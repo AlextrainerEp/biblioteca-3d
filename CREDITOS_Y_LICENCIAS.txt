@@ -1,0 +1,75 @@
+CRÉDITOS Y LICENCIAS DE TERCEROS - Alex Training Lab
+=====================================================
+
+La biblioteca de ejercicios en 3D de esta aplicación se basa en el proyecto
+"TalktoFit 3D Exercises", publicado con licencia MIT.
+
+  Proyecto : TalktoFit 3D Exercises
+  Autor    : Mustafa Cihat Aykaş
+  Fuente   : https://github.com/cihataykas/talktofit-3d-exercises
+  Licencia : MIT
+
+Los nombres de los ejercicios, los músculos y los errores de técnica se han
+traducido al español para esta aplicación. La traducción es obra de
+Alex Training Lab; los modelos, movimientos y reproductores 3D son del autor
+original. El nombre y el logotipo de TalktoFit no se usan en esta aplicación.
+
+Máquinas, bancos y torres de poleas (carpeta data/equipment/gym-*):
+  Proyecto : gym3d
+  Autor    : devteamdrew
+  Fuente   : https://github.com/devteamdrew/gym3d
+  Licencia : MIT
+
+
+-----------------------------------------------------------------------
+LICENCIA - TalktoFit 3D Exercises
+-----------------------------------------------------------------------
+
+MIT License
+
+Copyright (c) 2026 Mustafa Cihat Aykaş
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+-----------------------------------------------------------------------
+LICENCIA - gym3d
+-----------------------------------------------------------------------
+
+MIT License
+
+Copyright (c) 2026 devteamdrew
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

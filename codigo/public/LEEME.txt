@@ -1,0 +1,1 @@
+(los clips y modelos están en ../web; cópialos a public/ para recompilar)

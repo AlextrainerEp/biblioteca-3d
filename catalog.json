@@ -1,0 +1,6800 @@
+[
+ {
+  "id": "band-hip-abduction",
+  "name": "Abducción de cadera con goma",
+  "muscles": [
+   {
+    "name": "Abductores",
+    "share": 1.0
+   },
+   {
+    "name": "Glúteos",
+    "share": 0.7
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "side",
+    "label": "El cuerpo se inclina hacia atrás",
+    "region": "torso"
+   },
+   {
+    "id": "slouch",
+    "label": "La espalda alta se encorva",
+    "region": "back"
+   },
+   {
+    "id": "tempo",
+    "label": "Se hacen las repeticiones con prisa",
+    "region": "torso"
+   }
+  ],
+  "frames": 84,
+  "fps": 30,
+  "set": "e_glutes",
+  "nameEn": "Band Hip Abduction"
+ },
+ {
+  "id": "standing-cable-hip-abduction",
+  "name": "Abducción de cadera de pie en polea",
+  "muscles": [
+   {
+    "name": "Abductores",
+    "share": 1.0
+   },
+   {
+    "name": "Glúteos",
+    "share": 0.7
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "side",
+    "label": "El cuerpo se inclina hacia atrás",
+    "region": "torso"
+   },
+   {
+    "id": "slouch",
+    "label": "La espalda alta se encorva",
+    "region": "back"
+   },
+   {
+    "id": "tempo",
+    "label": "Se hacen las repeticiones con prisa",
+    "region": "torso"
+   }
+  ],
+  "frames": 90,
+  "fps": 30,
+  "set": "e_glutes",
+  "nameEn": "Standing Cable Hip Abduction"
+ },
+ {
+  "id": "bodyweight-hip-abduction",
+  "name": "Abducción de cadera en decúbito lateral",
+  "muscles": [
+   {
+    "name": "Abductores",
+    "share": 1.0
+   },
+   {
+    "name": "Glúteos",
+    "share": 0.8
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "side",
+    "label": "El cuerpo se inclina hacia atrás",
+    "region": "torso"
+   },
+   {
+    "id": "roll",
+    "label": "La cadera rota hacia atrás",
+    "region": "hips"
+   },
+   {
+    "id": "tempo",
+    "label": "Se hacen las repeticiones con prisa",
+    "region": "torso"
+   }
+  ],
+  "frames": 90,
+  "fps": 30,
+  "set": "e_glutes",
+  "nameEn": "Bodyweight Hip Abduction"
+ },
+ {
+  "id": "machine-hip-abduction",
+  "name": "Abducción de cadera en máquina",
+  "muscles": [
+   {
+    "name": "Abductores",
+    "share": 1.0
+   },
+   {
+    "name": "Glúteos",
+    "share": 0.8
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "half",
+    "label": "Las piernas se abren solo a la mitad",
+    "region": "knees"
+   },
+   {
+    "id": "slouch",
+    "label": "La espalda alta se encorva",
+    "region": "back"
+   },
+   {
+    "id": "tempo",
+    "label": "Se hacen las repeticiones con prisa",
+    "region": "torso"
+   }
+  ],
+  "frames": 90,
+  "fps": 30,
+  "set": "e_glutes",
+  "nameEn": "Machine Hip Abduction"
+ },
+ {
+  "id": "machine-hip-adduction",
+  "name": "Aducción de cadera en máquina",
+  "muscles": [
+   {
+    "name": "Aductores",
+    "share": 1.0
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "half",
+    "label": "Las piernas se cierran solo a la mitad",
+    "region": "knees"
+   },
+   {
+    "id": "slouch",
+    "label": "La espalda alta se encorva",
+    "region": "back"
+   },
+   {
+    "id": "tempo",
+    "label": "Se hacen las repeticiones con prisa",
+    "region": "torso"
+   }
+  ],
+  "frames": 90,
+  "fps": 30,
+  "set": "e_glutes",
+  "nameEn": "Machine Hip Adduction"
+ },
+ {
+  "id": "dumbbell-chest-fly",
+  "name": "Aperturas con mancuernas",
+  "muscles": [
+   {
+    "name": "Pectoral",
+    "share": 1.0
+   },
+   {
+    "name": "Deltoides anterior",
+    "share": 0.5
+   },
+   {
+    "name": "Bíceps",
+    "share": 0.25
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "bent",
+    "label": "Los codos se doblan y se convierte en un press",
+    "region": "elbows"
+   },
+   {
+    "id": "far",
+    "label": "Los brazos bajan demasiado",
+    "region": "shoulders"
+   },
+   {
+    "id": "hips",
+    "label": "La cadera se despega del banco",
+    "region": "hips"
+   }
+  ],
+  "frames": 114,
+  "fps": 30,
+  "set": "f_bench",
+  "nameEn": "Dumbbell Chest Fly"
+ },
+ {
+  "id": "cable-pec-fly",
+  "name": "Aperturas en polea",
+  "muscles": [
+   {
+    "name": "Pectoral",
+    "share": 1.0
+   },
+   {
+    "name": "Deltoides anterior",
+    "share": 0.5
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "bent",
+    "label": "Los codos se doblan y se convierte en un press",
+    "region": "elbows"
+   },
+   {
+    "id": "slouch",
+    "label": "La espalda alta se encorva",
+    "region": "back"
+   },
+   {
+    "id": "tempo",
+    "label": "Se hacen las repeticiones con prisa",
+    "region": "torso"
+   }
+  ],
+  "frames": 102,
+  "fps": 30,
+  "set": "h_press",
+  "nameEn": "Cable Pec Fly"
+ },
+ {
+  "id": "half-kneeling-hip-flexor-rock",
+  "name": "Balanceo de flexores de cadera en semiarrodillado",
+  "muscles": [
+   {
+    "name": "Flexores de cadera",
+    "share": 1.0
+   },
+   {
+    "name": "Cuádriceps",
+    "share": 0.7
+   },
+   {
+    "name": "Glúteos",
+    "share": 0.4
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "slouch",
+    "label": "La espalda alta se encorva",
+    "region": "back"
+   },
+   {
+    "id": "half",
+    "label": "No se llega lo suficientemente lejos",
+    "region": "hips"
+   },
+   {
+    "id": "tempo",
+    "label": "Se hacen las repeticiones con prisa",
+    "region": "torso"
+   }
+  ],
+  "frames": 108,
+  "fps": 30,
+  "set": "q_mobility",
+  "nameEn": "Half Kneeling Hip Flexor Rock"
+ },
+ {
+  "id": "bird-dog",
+  "name": "Bird dog",
+  "muscles": [
+   {
+    "name": "Core",
+    "share": 1.0
+   },
+   {
+    "name": "Glúteos",
+    "share": 0.8
+   },
+   {
+    "name": "Zona lumbar",
+    "share": 0.7
+   },
+   {
+    "name": "Deltoides anterior",
+    "share": 0.4
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "arch",
+    "label": "La zona lumbar se arquea",
+    "region": "back"
+   },
+   {
+    "id": "open",
+    "label": "La cadera se abre rotando",
+    "region": "hips"
+   },
+   {
+    "id": "neck",
+    "label": "La cabeza cae hacia delante",
+    "region": "neck"
+   }
+  ],
+  "frames": 180,
+  "fps": 30,
+  "set": "m_core",
+  "nameEn": "Bird Dog"
+ },
+ {
+  "id": "body-saw",
+  "name": "Body saw",
+  "muscles": [
+   {
+    "name": "Core",
+    "share": 1.0
+   },
+   {
+    "name": "Deltoides anterior",
+    "share": 0.6
+   },
+   {
+    "name": "Dorsales",
+    "share": 0.4
+   },
+   {
+    "name": "Glúteos",
+    "share": 0.3
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "sag",
+    "label": "La cadera se hunde",
+    "region": "hips"
+   },
+   {
+    "id": "pike",
+    "label": "La cadera está demasiado alta",
+    "region": "hips"
+   },
+   {
+    "id": "neck",
+    "label": "La cabeza cae hacia delante",
+    "region": "neck"
+   }
+  ],
+  "frames": 102,
+  "fps": 30,
+  "set": "m_core",
+  "nameEn": "Body Saw"
+ },
+ {
+  "id": "bounds",
+  "name": "Bounds (zancadas saltadas)",
+  "muscles": [
+   {
+    "name": "Glúteos",
+    "share": 1.0
+   },
+   {
+    "name": "Isquiosurales",
+    "share": 0.8
+   },
+   {
+    "name": "Cuádriceps",
+    "share": 0.8
+   },
+   {
+    "name": "Gemelos",
+    "share": 0.9
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "slouch",
+    "label": "La espalda alta se encorva",
+    "region": "back"
+   },
+   {
+    "id": "low",
+    "label": "Las rodillas quedan demasiado bajas",
+    "region": "knees"
+   }
+  ],
+  "frames": 32,
+  "fps": 30,
+  "set": "r_cardio",
+  "nameEn": "Bounds"
+ },
+ {
+  "id": "good-mornings",
+  "name": "Buenos días con barra",
+  "muscles": [
+   {
+    "name": "Isquiosurales",
+    "share": 1.0
+   },
+   {
+    "name": "Glúteos",
+    "share": 0.8
+   },
+   {
+    "name": "Zona lumbar",
+    "share": 0.8
+   },
+   {
+    "name": "Espalda alta",
+    "share": 0.3
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "back",
+    "label": "La espalda se redondea",
+    "region": "back"
+   },
+   {
+    "id": "squat",
+    "label": "Se hace sentadilla en vez de bisagra de cadera",
+    "region": "knees"
+   },
+   {
+    "id": "over",
+    "label": "Se inclina hacia atrás arriba",
+    "region": "back"
+   }
+  ],
+  "frames": 120,
+  "fps": 30,
+  "set": "d_hinge",
+  "nameEn": "Good Mornings"
+ },
+ {
+  "id": "dumbbell-good-morning",
+  "name": "Buenos días con mancuerna",
+  "muscles": [
+   {
+    "name": "Isquiosurales",
+    "share": 1.0
+   },
+   {
+    "name": "Glúteos",
+    "share": 0.8
+   },
+   {
+    "name": "Zona lumbar",
+    "share": 0.8
+   },
+   {
+    "name": "Espalda alta",
+    "share": 0.3
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "back",
+    "label": "La espalda se redondea",
+    "region": "back"
+   },
+   {
+    "id": "squat",
+    "label": "Se hace sentadilla en vez de bisagra de cadera",
+    "region": "knees"
+   },
+   {
+    "id": "over",
+    "label": "Se inclina hacia atrás arriba",
+    "region": "back"
+   }
+  ],
+  "frames": 120,
+  "fps": 30,
+  "set": "d_hinge",
+  "nameEn": "Dumbbell Good Morning"
+ },
+ {
+  "id": "seated-pelvic-tilt-anterior-posterior",
+  "name": "Báscula pélvica sentado",
+  "muscles": [
+   {
+    "name": "Zona lumbar",
+    "share": 1.0
+   },
+   {
+    "name": "Core",
+    "share": 0.8
+   },
+   {
+    "name": "Flexores de cadera",
+    "share": 0.4
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "slouch",
+    "label": "La espalda alta se encorva",
+    "region": "back"
+   },
+   {
+    "id": "half",
+    "label": "El movimiento es demasiado corto",
+    "region": "hips"
+   },
+   {
+    "id": "tempo",
+    "label": "Se hacen las repeticiones con prisa",
+    "region": "torso"
+   }
+  ],
+  "frames": 132,
+  "fps": 30,
+  "set": "q_mobility",
+  "nameEn": "Seated Pelvic Tilt Anterior Posterior"
+ },
+ {
+  "id": "90-90-hip-switches",
+  "name": "Cambios de cadera 90/90",
+  "muscles": [
+   {
+    "name": "Glúteos",
+    "share": 1.0
+   },
+   {
+    "name": "Abductores",
+    "share": 0.7
+   },
+   {
+    "name": "Aductores",
+    "share": 0.7
+   },
+   {
+    "name": "Flexores de cadera",
+    "share": 0.5
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "slouch",
+    "label": "La espalda alta se encorva",
+    "region": "back"
+   },
+   {
+    "id": "half",
+    "label": "No se llega lo suficientemente lejos",
+    "region": "hips"
+   },
+   {
+    "id": "tempo",
+    "label": "Se hacen las repeticiones con prisa",
+    "region": "torso"
+   }
+  ],
+  "frames": 180,
+  "fps": 30,
+  "set": "q_mobility",
+  "nameEn": "90/90 Hip Switches"
+ },
+ {
+  "id": "cable-standing-low-to-high-wood-chopper",
+  "name": "Chop diagonal ascendente en polea de pie",
+  "muscles": [
+   {
+    "name": "Oblicuos",
+    "share": 1.0
+   },
+   {
+    "name": "Core",
+    "share": 0.9
+   },
+   {
+    "name": "Deltoides anterior",
+    "share": 0.4
+   },
+   {
+    "name": "Dorsales",
+    "share": 0.3
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "arms",
+    "label": "Solo se mueven los brazos",
+    "region": "torso"
+   },
+   {
+    "id": "slouch",
+    "label": "La espalda alta se encorva",
+    "region": "back"
+   },
+   {
+    "id": "tempo",
+    "label": "Se hacen las repeticiones con prisa",
+    "region": "torso"
+   }
+  ],
+  "frames": 96,
+  "fps": 30,
+  "set": "m_core",
+  "nameEn": "Cable Standing Low To High Wood Chopper"
+ },
+ {
+  "id": "standing-high-to-low-cable-chop",
+  "name": "Chop diagonal descendente en polea de pie",
+  "muscles": [
+   {
+    "name": "Oblicuos",
+    "share": 1.0
+   },
+   {
+    "name": "Core",
+    "share": 0.9
+   },
+   {
+    "name": "Deltoides anterior",
+    "share": 0.4
+   },
+   {
+    "name": "Dorsales",
+    "share": 0.3
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "arms",
+    "label": "Solo se mueven los brazos",
+    "region": "torso"
+   },
+   {
+    "id": "slouch",
+    "label": "La espalda alta se encorva",
+    "region": "back"
+   },
+   {
+    "id": "tempo",
+    "label": "Se hacen las repeticiones con prisa",
+    "region": "torso"
+   }
+  ],
+  "frames": 96,
+  "fps": 30,
+  "set": "m_core",
+  "nameEn": "Standing High-to-Low Cable Chop"
+ },
+ {
+  "id": "banded-clamshell",
+  "name": "Clamshell con goma",
+  "muscles": [
+   {
+    "name": "Abductores",
+    "share": 1.0
+   },
+   {
+    "name": "Glúteos",
+    "share": 0.9
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "half",
+    "label": "Las piernas se abren solo a la mitad",
+    "region": "knees"
+   },
+   {
+    "id": "roll",
+    "label": "La cadera rota hacia atrás",
+    "region": "hips"
+   },
+   {
+    "id": "tempo",
+    "label": "Se hacen las repeticiones con prisa",
+    "region": "torso"
+   }
+  ],
+  "frames": 90,
+  "fps": 30,
+  "set": "e_glutes",
+  "nameEn": "Banded Clamshell"
+ },
+ {
+  "id": "spider-curl",
+  "name": "Curl araña",
+  "muscles": [
+   {
+    "name": "Bíceps",
+    "share": 1.0
+   },
+   {
+    "name": "Antebrazos",
+    "share": 0.5
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "half",
+    "label": "Solo se hace la mitad del recorrido",
+    "region": "elbows"
+   },
+   {
+    "id": "wrists",
+    "label": "Las muñecas se doblan hacia atrás",
+    "region": "wrists"
+   },
+   {
+    "id": "tempo",
+    "label": "Se hacen las repeticiones con prisa",
+    "region": "torso"
+   }
+  ],
+  "frames": 96,
+  "fps": 30,
+  "set": "j_arms",
+  "nameEn": "Spider Curl"
+ },
+ {
+  "id": "dumbbell-curl",
+  "name": "Curl de bíceps con mancuernas",
+  "muscles": [
+   {
+    "name": "Bíceps",
+    "share": 1.0
+   },
+   {
+    "name": "Antebrazos",
+    "share": 0.5
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "swing",
+    "label": "Se balancea el cuerpo para ayudarse",
+    "region": "back"
+   },
+   {
+    "id": "drift",
+    "label": "Los codos se adelantan",
+    "region": "elbows"
+   },
+   {
+    "id": "wrists",
+    "label": "Las muñecas se doblan hacia atrás",
+    "region": "wrists"
+   }
+  ],
+  "frames": 102,
+  "fps": 30,
+  "set": "c_pull",
+  "nameEn": "Dumbbell Curl"
+ },
+ {
+  "id": "dumbbell-incline-curl",
+  "name": "Curl de bíceps en banco inclinado",
+  "muscles": [
+   {
+    "name": "Bíceps",
+    "share": 1.0
+   },
+   {
+    "name": "Antebrazos",
+    "share": 0.5
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "half",
+    "label": "Solo se hace la mitad del recorrido",
+    "region": "elbows"
+   },
+   {
+    "id": "drift",
+    "label": "Los codos se adelantan",
+    "region": "elbows"
+   },
+   {
+    "id": "wrists",
+    "label": "Las muñecas se doblan hacia atrás",
+    "region": "wrists"
+   }
+  ],
+  "frames": 96,
+  "fps": 30,
+  "set": "j_arms",
+  "nameEn": "Dumbbell Incline Curl"
+ },
+ {
+  "id": "stability-ball-leg-curl",
+  "name": "Curl femoral con fitball",
+  "muscles": [
+   {
+    "name": "Isquiosurales",
+    "share": 1.0
+   },
+   {
+    "name": "Glúteos",
+    "share": 0.8
+   },
+   {
+    "name": "Gemelos",
+    "share": 0.4
+   },
+   {
+    "name": "Core",
+    "share": 0.4
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "half",
+    "label": "La cadera se queda demasiado baja",
+    "region": "hips"
+   },
+   {
+    "id": "arch",
+    "label": "La zona lumbar se arquea",
+    "region": "back"
+   },
+   {
+    "id": "tempo",
+    "label": "Se hacen las repeticiones con prisa",
+    "region": "torso"
+   }
+  ],
+  "frames": 114,
+  "fps": 30,
+  "set": "d_hinge",
+  "nameEn": "Stability Ball Leg Curl"
+ },
+ {
+  "id": "band-leg-curl",
+  "name": "Curl femoral con goma",
+  "muscles": [
+   {
+    "name": "Isquiosurales",
+    "share": 1.0
+   },
+   {
+    "name": "Gemelos",
+    "share": 0.35
+   },
+   {
+    "name": "Glúteos",
+    "share": 0.3
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "half",
+    "label": "Solo se hace la mitad del recorrido",
+    "region": "knees"
+   },
+   {
+    "id": "lift",
+    "label": "La cadera se levanta para ayudarse",
+    "region": "hips"
+   },
+   {
+    "id": "tempo",
+    "label": "Se hacen las repeticiones con prisa",
+    "region": "torso"
+   }
+  ],
+  "frames": 102,
+  "fps": 30,
+  "set": "c_legs",
+  "nameEn": "Band Leg Curl"
+ },
+ {
+  "id": "towel-slide-leg-curl",
+  "name": "Curl femoral deslizando con toalla",
+  "muscles": [
+   {
+    "name": "Isquiosurales",
+    "share": 1.0
+   },
+   {
+    "name": "Glúteos",
+    "share": 0.7
+   },
+   {
+    "name": "Gemelos",
+    "share": 0.3
+   },
+   {
+    "name": "Zona lumbar",
+    "share": 0.3
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "drop",
+    "label": "La cadera cae",
+    "region": "hips"
+   },
+   {
+    "id": "half",
+    "label": "Los pies quedan demasiado separados",
+    "region": "knees"
+   }
+  ],
+  "frames": 120,
+  "fps": 30,
+  "set": "c_legs",
+  "nameEn": "Towel Slide Leg Curl"
+ },
+ {
+  "id": "single-leg-slider-leg-curl",
+  "name": "Curl femoral unilateral con slider",
+  "muscles": [
+   {
+    "name": "Isquiosurales",
+    "share": 1.0
+   },
+   {
+    "name": "Glúteos",
+    "share": 0.7
+   },
+   {
+    "name": "Gemelos",
+    "share": 0.3
+   },
+   {
+    "name": "Zona lumbar",
+    "share": 0.3
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "half",
+    "label": "La cadera se queda demasiado baja",
+    "region": "hips"
+   },
+   {
+    "id": "arch",
+    "label": "La zona lumbar se arquea",
+    "region": "back"
+   },
+   {
+    "id": "tempo",
+    "label": "Se hacen las repeticiones con prisa",
+    "region": "torso"
+   }
+  ],
+  "frames": 120,
+  "fps": 30,
+  "set": "d_hinge",
+  "nameEn": "Single-Leg Slider Leg Curl"
+ },
+ {
+  "id": "nordic-hamstring-curl",
+  "name": "Curl nórdico",
+  "muscles": [
+   {
+    "name": "Isquiosurales",
+    "share": 1.0
+   },
+   {
+    "name": "Glúteos",
+    "share": 0.4
+   },
+   {
+    "name": "Gemelos",
+    "share": 0.3
+   },
+   {
+    "name": "Zona lumbar",
+    "share": 0.3
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "hips",
+    "label": "La cadera se dobla",
+    "region": "hips"
+   },
+   {
+    "id": "half",
+    "label": "Se para demasiado pronto",
+    "region": "knees"
+   }
+  ],
+  "frames": 138,
+  "fps": 30,
+  "set": "c_legs",
+  "nameEn": "Nordic Hamstring Curl"
+ },
+ {
+  "id": "eccentric-nordic-assisted",
+  "name": "Curl nórdico excéntrico asistido",
+  "muscles": [
+   {
+    "name": "Isquiosurales",
+    "share": 1.0
+   },
+   {
+    "name": "Glúteos",
+    "share": 0.4
+   },
+   {
+    "name": "Gemelos",
+    "share": 0.3
+   },
+   {
+    "name": "Zona lumbar",
+    "share": 0.3
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "hips",
+    "label": "La cadera se dobla",
+    "region": "hips"
+   },
+   {
+    "id": "half",
+    "label": "Se para demasiado pronto",
+    "region": "knees"
+   }
+  ],
+  "frames": 168,
+  "fps": 30,
+  "set": "c_legs",
+  "nameEn": "Eccentric Nordic Assisted"
+ },
+ {
+  "id": "dumbbell-preacher-curl",
+  "name": "Curl predicador con mancuerna",
+  "muscles": [
+   {
+    "name": "Bíceps",
+    "share": 1.0
+   },
+   {
+    "name": "Antebrazos",
+    "share": 0.5
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "half",
+    "label": "Solo se hace la mitad del recorrido",
+    "region": "elbows"
+   },
+   {
+    "id": "wrists",
+    "label": "Las muñecas se doblan hacia atrás",
+    "region": "wrists"
+   },
+   {
+    "id": "tempo",
+    "label": "Se hacen las repeticiones con prisa",
+    "region": "torso"
+   }
+  ],
+  "frames": 96,
+  "fps": 30,
+  "set": "j_arms",
+  "nameEn": "Dumbbell Preacher Curl"
+ },
+ {
+  "id": "arm-circles-front-back",
+  "name": "Círculos de brazos hacia delante y atrás",
+  "muscles": [
+   {
+    "name": "Deltoides lateral",
+    "share": 1.0
+   },
+   {
+    "name": "Deltoides anterior",
+    "share": 0.7
+   },
+   {
+    "name": "Deltoides posterior",
+    "share": 0.7
+   },
+   {
+    "name": "Trapecio",
+    "share": 0.3
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "arch",
+    "label": "La zona lumbar se arquea",
+    "region": "back"
+   },
+   {
+    "id": "neck",
+    "label": "La cabeza cae hacia delante",
+    "region": "neck"
+   },
+   {
+    "id": "tempo",
+    "label": "Se hacen las repeticiones con prisa",
+    "region": "torso"
+   }
+  ],
+  "frames": 78,
+  "fps": 30,
+  "set": "i_raise",
+  "nameEn": "Arm Circles Front / Back"
+ },
+ {
+  "id": "hip-circles",
+  "name": "Círculos de cadera",
+  "muscles": [
+   {
+    "name": "Abductores",
+    "share": 1.0
+   },
+   {
+    "name": "Flexores de cadera",
+    "share": 0.7
+   },
+   {
+    "name": "Glúteos",
+    "share": 0.6
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "side",
+    "label": "El cuerpo se inclina hacia atrás",
+    "region": "torso"
+   },
+   {
+    "id": "slouch",
+    "label": "La espalda alta se encorva",
+    "region": "back"
+   },
+   {
+    "id": "tempo",
+    "label": "Se hacen las repeticiones con prisa",
+    "region": "torso"
+   }
+  ],
+  "frames": 102,
+  "fps": 30,
+  "set": "e_glutes",
+  "nameEn": "Hip Circles"
+ },
+ {
+  "id": "dead-bug",
+  "name": "Dead bug",
+  "muscles": [
+   {
+    "name": "Core",
+    "share": 1.0
+   },
+   {
+    "name": "Flexores de cadera",
+    "share": 0.5
+   },
+   {
+    "name": "Deltoides anterior",
+    "share": 0.2
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "arch",
+    "label": "La zona lumbar se despega del suelo",
+    "region": "back"
+   },
+   {
+    "id": "neck",
+    "label": "La barbilla se pega al pecho",
+    "region": "neck"
+   },
+   {
+    "id": "tempo",
+    "label": "Se hacen las repeticiones con prisa",
+    "region": "torso"
+   }
+  ],
+  "frames": 168,
+  "fps": 30,
+  "set": "m_core",
+  "nameEn": "Dead Bug"
+ },
+ {
+  "id": "dead-bug-weighted",
+  "name": "Dead bug con peso",
+  "muscles": [
+   {
+    "name": "Core",
+    "share": 1.0
+   },
+   {
+    "name": "Flexores de cadera",
+    "share": 0.5
+   },
+   {
+    "name": "Deltoides anterior",
+    "share": 0.2
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "arch",
+    "label": "La zona lumbar se despega del suelo",
+    "region": "back"
+   },
+   {
+    "id": "neck",
+    "label": "La barbilla se pega al pecho",
+    "region": "neck"
+   },
+   {
+    "id": "tempo",
+    "label": "Se hacen las repeticiones con prisa",
+    "region": "torso"
+   }
+  ],
+  "frames": 168,
+  "fps": 30,
+  "set": "m_core",
+  "nameEn": "Dead Bug Weighted"
+ },
+ {
+  "id": "slider-adductor-slide",
+  "name": "Deslizamiento de aductores con slider",
+  "muscles": [
+   {
+    "name": "Aductores",
+    "share": 1.0
+   },
+   {
+    "name": "Cuádriceps",
+    "share": 0.8
+   },
+   {
+    "name": "Glúteos",
+    "share": 0.7
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "half",
+    "label": "La pierna se desliza solo hasta la mitad",
+    "region": "knees"
+   },
+   {
+    "id": "slouch",
+    "label": "La espalda alta se encorva",
+    "region": "back"
+   },
+   {
+    "id": "tempo",
+    "label": "Se hacen las repeticiones con prisa",
+    "region": "torso"
+   }
+  ],
+  "frames": 114,
+  "fps": 30,
+  "set": "e_glutes",
+  "nameEn": "Slider Adductor Slide"
+ },
+ {
+  "id": "band-shoulder-dislocates",
+  "name": "Dislocaciones de hombro con goma",
+  "muscles": [
+   {
+    "name": "Deltoides anterior",
+    "share": 0.8
+   },
+   {
+    "name": "Deltoides posterior",
+    "share": 0.7
+   },
+   {
+    "name": "Pectoral",
+    "share": 0.4
+   },
+   {
+    "name": "Espalda alta",
+    "share": 0.4
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "arch",
+    "label": "La zona lumbar se arquea",
+    "region": "back"
+   },
+   {
+    "id": "neck",
+    "label": "La cabeza cae hacia delante",
+    "region": "neck"
+   },
+   {
+    "id": "tempo",
+    "label": "Se hacen las repeticiones con prisa",
+    "region": "torso"
+   }
+  ],
+  "frames": 150,
+  "fps": 30,
+  "set": "i_raise",
+  "nameEn": "Band Shoulder Dislocates"
+ },
+ {
+  "id": "band-assisted-pull-up",
+  "name": "Dominada asistida con goma",
+  "muscles": [
+   {
+    "name": "Dorsales",
+    "share": 1.0
+   },
+   {
+    "name": "Espalda alta",
+    "share": 0.8
+   },
+   {
+    "name": "Bíceps",
+    "share": 0.7
+   },
+   {
+    "name": "Deltoides posterior",
+    "share": 0.4
+   },
+   {
+    "name": "Antebrazos",
+    "share": 0.5
+   },
+   {
+    "name": "Trapecio",
+    "share": 0.3
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "half",
+    "label": "La barbilla queda por debajo de la barra",
+    "region": "elbows"
+   },
+   {
+    "id": "neck",
+    "label": "La barbilla se estira hacia la barra",
+    "region": "neck"
+   },
+   {
+    "id": "tempo",
+    "label": "Se hacen las repeticiones con prisa",
+    "region": "torso"
+   }
+  ],
+  "frames": 102,
+  "fps": 30,
+  "set": "l_pulls",
+  "nameEn": "Band Assisted Pull-Up"
+ },
+ {
+  "id": "foot-assisted-pull-up",
+  "name": "Dominada con pies apoyados",
+  "muscles": [
+   {
+    "name": "Dorsales",
+    "share": 1.0
+   },
+   {
+    "name": "Espalda alta",
+    "share": 0.8
+   },
+   {
+    "name": "Bíceps",
+    "share": 0.7
+   },
+   {
+    "name": "Deltoides posterior",
+    "share": 0.4
+   },
+   {
+    "name": "Antebrazos",
+    "share": 0.5
+   },
+   {
+    "name": "Trapecio",
+    "share": 0.3
+   },
+   {
+    "name": "Cuádriceps",
+    "share": 0.3
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "half",
+    "label": "La barbilla queda por debajo de la barra",
+    "region": "elbows"
+   },
+   {
+    "id": "neck",
+    "label": "La barbilla se estira hacia la barra",
+    "region": "neck"
+   },
+   {
+    "id": "tempo",
+    "label": "Se hacen las repeticiones con prisa",
+    "region": "torso"
+   }
+  ],
+  "frames": 108,
+  "fps": 30,
+  "set": "l_pulls",
+  "nameEn": "Foot Assisted Pull-Up"
+ },
+ {
+  "id": "pull-ups",
+  "name": "Dominadas",
+  "muscles": [
+   {
+    "name": "Dorsales",
+    "share": 1.0
+   },
+   {
+    "name": "Espalda alta",
+    "share": 0.8
+   },
+   {
+    "name": "Bíceps",
+    "share": 0.7
+   },
+   {
+    "name": "Deltoides posterior",
+    "share": 0.4
+   },
+   {
+    "name": "Antebrazos",
+    "share": 0.5
+   },
+   {
+    "name": "Trapecio",
+    "share": 0.3
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "half",
+    "label": "La barbilla queda por debajo de la barra",
+    "region": "elbows"
+   },
+   {
+    "id": "kick",
+    "label": "Las piernas patalean para ayudarse",
+    "region": "hips"
+   },
+   {
+    "id": "neck",
+    "label": "La barbilla se estira hacia la barra",
+    "region": "neck"
+   }
+  ],
+  "frames": 102,
+  "fps": 30,
+  "set": "l_pulls",
+  "nameEn": "Pull Ups"
+ },
+ {
+  "id": "scapular-pull-up",
+  "name": "Dominadas escapulares",
+  "muscles": [
+   {
+    "name": "Trapecio",
+    "share": 0.8
+   },
+   {
+    "name": "Espalda alta",
+    "share": 1.0
+   },
+   {
+    "name": "Dorsales",
+    "share": 0.7
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "neck",
+    "label": "La cabeza se adelanta",
+    "region": "neck"
+   },
+   {
+    "id": "knees",
+    "label": "Las rodillas se suben",
+    "region": "hips"
+   }
+  ],
+  "frames": 84,
+  "fps": 30,
+  "set": "l_pulls",
+  "nameEn": "Scapular Pull-Up"
+ },
+ {
+  "id": "weighted-pull-ups",
+  "name": "Dominadas lastradas",
+  "muscles": [
+   {
+    "name": "Dorsales",
+    "share": 1.0
+   },
+   {
+    "name": "Espalda alta",
+    "share": 0.8
+   },
+   {
+    "name": "Bíceps",
+    "share": 0.7
+   },
+   {
+    "name": "Deltoides posterior",
+    "share": 0.4
+   },
+   {
+    "name": "Antebrazos",
+    "share": 0.5
+   },
+   {
+    "name": "Trapecio",
+    "share": 0.3
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "half",
+    "label": "La barbilla queda por debajo de la barra",
+    "region": "elbows"
+   },
+   {
+    "id": "neck",
+    "label": "La barbilla se estira hacia la barra",
+    "region": "neck"
+   },
+   {
+    "id": "tempo",
+    "label": "Se hacen las repeticiones con prisa",
+    "region": "torso"
+   }
+  ],
+  "frames": 102,
+  "fps": 30,
+  "set": "l_pulls",
+  "nameEn": "Weighted Pull Ups"
+ },
+ {
+  "id": "prone-y-t-raises",
+  "name": "Elevaciones Y-T en prono",
+  "muscles": [
+   {
+    "name": "Trapecio",
+    "share": 1.0
+   },
+   {
+    "name": "Deltoides posterior",
+    "share": 0.9
+   },
+   {
+    "name": "Espalda alta",
+    "share": 0.8
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "bent",
+    "label": "Los codos se doblan y se convierte en un remo",
+    "region": "elbows"
+   },
+   {
+    "id": "neck",
+    "label": "La cabeza se echa hacia atrás",
+    "region": "neck"
+   },
+   {
+    "id": "shrug",
+    "label": "Los hombros suben hacia las orejas",
+    "region": "shoulders"
+   }
+  ],
+  "frames": 156,
+  "fps": 30,
+  "set": "i_raise",
+  "nameEn": "Prone Y T Raises"
+ },
+ {
+  "id": "dumbbell-lateral-raise",
+  "name": "Elevaciones laterales con mancuernas",
+  "muscles": [
+   {
+    "name": "Deltoides lateral",
+    "share": 1.0
+   },
+   {
+    "name": "Deltoides anterior",
+    "share": 0.4
+   },
+   {
+    "name": "Trapecio",
+    "share": 0.4
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "swing",
+    "label": "Se balancea el cuerpo para ayudarse",
+    "region": "back"
+   },
+   {
+    "id": "high",
+    "label": "Los brazos suben demasiado",
+    "region": "shoulders"
+   },
+   {
+    "id": "bent",
+    "label": "Los codos se doblan demasiado",
+    "region": "elbows"
+   }
+  ],
+  "frames": 96,
+  "fps": 30,
+  "set": "i_raise",
+  "nameEn": "Dumbbell Lateral Raise"
+ },
+ {
+  "id": "bodyweight-donkey-calf-raise",
+  "name": "Elevación de talones tipo burro con peso corporal",
+  "muscles": [
+   {
+    "name": "Gemelos",
+    "share": 1.0
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "half",
+    "label": "Los talones suben solo la mitad",
+    "region": "feet"
+   },
+   {
+    "id": "soft",
+    "label": "El cuerpo se balancea hacia delante",
+    "region": "torso"
+   },
+   {
+    "id": "tempo",
+    "label": "Se hacen las repeticiones con prisa",
+    "region": "torso"
+   }
+  ],
+  "frames": 84,
+  "fps": 30,
+  "set": "e_glutes",
+  "nameEn": "Bodyweight Donkey Calf Raise"
+ },
+ {
+  "id": "single-leg-standing-calf-raise",
+  "name": "Elevación de talones unilateral de pie",
+  "muscles": [
+   {
+    "name": "Gemelos",
+    "share": 1.0
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "half",
+    "label": "Los talones suben solo la mitad",
+    "region": "feet"
+   },
+   {
+    "id": "soft",
+    "label": "El cuerpo se balancea hacia delante",
+    "region": "torso"
+   },
+   {
+    "id": "tempo",
+    "label": "Se hacen las repeticiones con prisa",
+    "region": "torso"
+   }
+  ],
+  "frames": 84,
+  "fps": 30,
+  "set": "e_glutes",
+  "nameEn": "Single-Leg Standing Calf Raise"
+ },
+ {
+  "id": "dumbbell-shrug",
+  "name": "Encogimientos con mancuernas",
+  "muscles": [
+   {
+    "name": "Trapecio",
+    "share": 1.0
+   },
+   {
+    "name": "Espalda alta",
+    "share": 0.4
+   },
+   {
+    "name": "Antebrazos",
+    "share": 0.3
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "roll",
+    "label": "Los hombros se van hacia delante",
+    "region": "shoulders"
+   },
+   {
+    "id": "half",
+    "label": "Los hombros suben muy poco",
+    "region": "shoulders"
+   },
+   {
+    "id": "neck",
+    "label": "La cabeza empuja hacia delante",
+    "region": "neck"
+   }
+  ],
+  "frames": 78,
+  "fps": 30,
+  "set": "i_raise",
+  "nameEn": "Dumbbell Shrug"
+ },
+ {
+  "id": "single-leg-balance",
+  "name": "Equilibrio monopodal",
+  "muscles": [
+   {
+    "name": "Glúteos",
+    "share": 1.0
+   },
+   {
+    "name": "Gemelos",
+    "share": 0.8
+   },
+   {
+    "name": "Abductores",
+    "share": 0.7
+   },
+   {
+    "name": "Core",
+    "share": 0.4
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "side",
+    "label": "La cadera cae hacia un lado",
+    "region": "hips"
+   },
+   {
+    "id": "knees",
+    "label": "La rodilla se mete hacia dentro",
+    "region": "knees"
+   }
+  ],
+  "frames": 120,
+  "fps": 30,
+  "set": "q_mobility",
+  "nameEn": "Single Leg Balance"
+ },
+ {
+  "id": "mountain-climber",
+  "name": "Escaladores (mountain climbers)",
+  "muscles": [
+   {
+    "name": "Core",
+    "share": 1.0
+   },
+   {
+    "name": "Flexores de cadera",
+    "share": 0.8
+   },
+   {
+    "name": "Deltoides anterior",
+    "share": 0.5
+   },
+   {
+    "name": "Cuádriceps",
+    "share": 0.4
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "pike",
+    "label": "La cadera está demasiado alta",
+    "region": "hips"
+   },
+   {
+    "id": "neck",
+    "label": "La cabeza cae hacia delante",
+    "region": "neck"
+   },
+   {
+    "id": "tempo",
+    "label": "Se hacen las repeticiones con prisa",
+    "region": "torso"
+   }
+  ],
+  "frames": 39,
+  "fps": 30,
+  "set": "m_core",
+  "nameEn": "Mountain Climber"
+ },
+ {
+  "id": "quadruped-bent-knee-hip-extension",
+  "name": "Extensión de cadera con rodilla flexionada en cuadrupedia",
+  "muscles": [
+   {
+    "name": "Glúteos",
+    "share": 1.0
+   },
+   {
+    "name": "Isquiosurales",
+    "share": 0.6
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "arch",
+    "label": "La zona lumbar se arquea",
+    "region": "back"
+   },
+   {
+    "id": "open",
+    "label": "La cadera se abre rotando",
+    "region": "hips"
+   },
+   {
+    "id": "half",
+    "label": "La pierna se para a la mitad",
+    "region": "hips"
+   }
+  ],
+  "frames": 84,
+  "fps": 30,
+  "set": "e_glutes",
+  "nameEn": "Quadruped Bent Knee Hip Extension"
+ },
+ {
+  "id": "machine-leg-extension",
+  "name": "Extensión de cuádriceps en máquina",
+  "muscles": [
+   {
+    "name": "Cuádriceps",
+    "share": 1.0
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "half",
+    "label": "Las rodillas no se estiran del todo",
+    "region": "knees"
+   },
+   {
+    "id": "lift",
+    "label": "La espalda se despega del respaldo",
+    "region": "back"
+   },
+   {
+    "id": "tempo",
+    "label": "Se hacen las repeticiones con prisa",
+    "region": "torso"
+   }
+  ],
+  "frames": 102,
+  "fps": 30,
+  "set": "c_legs",
+  "nameEn": "Machine Leg Extension"
+ },
+ {
+  "id": "cable-rope-pushdown",
+  "name": "Extensión de tríceps en polea con cuerda",
+  "muscles": [
+   {
+    "name": "Tríceps",
+    "share": 1.0
+   },
+   {
+    "name": "Antebrazos",
+    "share": 0.25
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "drift",
+    "label": "Los codos se adelantan",
+    "region": "elbows"
+   },
+   {
+    "id": "lean",
+    "label": "Se apoya en el peso",
+    "region": "torso"
+   },
+   {
+    "id": "half",
+    "label": "Los brazos no se estiran del todo",
+    "region": "elbows"
+   }
+  ],
+  "frames": 90,
+  "fps": 30,
+  "set": "j_arms",
+  "nameEn": "Cable Rope Pushdown"
+ },
+ {
+  "id": "cable-rope-overhead-tricep-extension",
+  "name": "Extensión de tríceps sobre la cabeza en polea con cuerda",
+  "muscles": [
+   {
+    "name": "Tríceps",
+    "share": 1.0
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "wide",
+    "label": "Los codos se abren hacia fuera",
+    "region": "elbows"
+   },
+   {
+    "id": "arch",
+    "label": "La zona lumbar se arquea",
+    "region": "back"
+   },
+   {
+    "id": "half",
+    "label": "Los brazos no se estiran del todo",
+    "region": "elbows"
+   }
+  ],
+  "frames": 96,
+  "fps": 30,
+  "set": "j_arms",
+  "nameEn": "Cable Rope Overhead Tricep Extension"
+ },
+ {
+  "id": "back-extension",
+  "name": "Extensión lumbar en banco",
+  "muscles": [
+   {
+    "name": "Zona lumbar",
+    "share": 1.0
+   },
+   {
+    "name": "Glúteos",
+    "share": 0.9
+   },
+   {
+    "name": "Isquiosurales",
+    "share": 0.8
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "over",
+    "label": "Se sube demasiado",
+    "region": "back"
+   },
+   {
+    "id": "neck",
+    "label": "La cabeza se echa hacia atrás",
+    "region": "neck"
+   },
+   {
+    "id": "tempo",
+    "label": "Se hacen las repeticiones con prisa",
+    "region": "torso"
+   }
+  ],
+  "frames": 114,
+  "fps": 30,
+  "set": "e_glutes",
+  "nameEn": "Back Extension"
+ },
+ {
+  "id": "thoracic-extension-over-foam-roller",
+  "name": "Extensión torácica con rodillo",
+  "muscles": [
+   {
+    "name": "Zona lumbar",
+    "share": 1.0
+   },
+   {
+    "name": "Espalda alta",
+    "share": 0.7
+   },
+   {
+    "name": "Pectoral",
+    "share": 0.4
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "neck",
+    "label": "La cabeza cuelga hacia atrás",
+    "region": "neck"
+   },
+   {
+    "id": "half",
+    "label": "No se llega lo suficientemente lejos",
+    "region": "torso"
+   },
+   {
+    "id": "tempo",
+    "label": "Se hacen las repeticiones con prisa",
+    "region": "torso"
+   }
+  ],
+  "frames": 180,
+  "fps": 30,
+  "set": "q_mobility",
+  "nameEn": "Thoracic Extension over Foam Roller"
+ },
+ {
+  "id": "cable-rope-face-pulls",
+  "name": "Face pull en polea con cuerda",
+  "muscles": [
+   {
+    "name": "Deltoides posterior",
+    "share": 1.0
+   },
+   {
+    "name": "Espalda alta",
+    "share": 0.8
+   },
+   {
+    "name": "Trapecio",
+    "share": 0.7
+   },
+   {
+    "name": "Bíceps",
+    "share": 0.3
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "low",
+    "label": "Los codos caen",
+    "region": "elbows"
+   },
+   {
+    "id": "swing",
+    "label": "Se inclina hacia atrás para tirar",
+    "region": "back"
+   },
+   {
+    "id": "shrug",
+    "label": "Los hombros suben hacia las orejas",
+    "region": "shoulders"
+   }
+  ],
+  "frames": 96,
+  "fps": 30,
+  "set": "k_rows",
+  "nameEn": "Cable Rope Face Pulls"
+ },
+ {
+  "id": "fire-hydrants",
+  "name": "Fire hydrants (hidrante)",
+  "muscles": [
+   {
+    "name": "Abductores",
+    "share": 1.0
+   },
+   {
+    "name": "Glúteos",
+    "share": 0.9
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "arch",
+    "label": "La zona lumbar se arquea",
+    "region": "back"
+   },
+   {
+    "id": "open",
+    "label": "La cadera se abre rotando",
+    "region": "hips"
+   },
+   {
+    "id": "half",
+    "label": "La pierna se para a la mitad",
+    "region": "hips"
+   }
+  ],
+  "frames": 84,
+  "fps": 30,
+  "set": "e_glutes",
+  "nameEn": "Fire Hydrants"
+ },
+ {
+  "id": "push-up",
+  "name": "Flexiones",
+  "muscles": [
+   {
+    "name": "Pectoral",
+    "share": 1.0
+   },
+   {
+    "name": "Tríceps",
+    "share": 0.8
+   },
+   {
+    "name": "Deltoides anterior",
+    "share": 0.7
+   },
+   {
+    "name": "Core",
+    "share": 0.4
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "sag",
+    "label": "La cadera se hunde",
+    "region": "hips"
+   },
+   {
+    "id": "pike",
+    "label": "La cadera está demasiado alta",
+    "region": "hips"
+   },
+   {
+    "id": "half",
+    "label": "Solo se baja la mitad",
+    "region": "elbows"
+   }
+  ],
+  "frames": 90,
+  "fps": 30,
+  "set": "g_push",
+  "nameEn": "Push Up"
+ },
+ {
+  "id": "push-up-plus",
+  "name": "Flexiones con protracción escapular",
+  "muscles": [
+   {
+    "name": "Deltoides anterior",
+    "share": 0.7
+   },
+   {
+    "name": "Pectoral",
+    "share": 0.6
+   },
+   {
+    "name": "Core",
+    "share": 0.4
+   },
+   {
+    "name": "Espalda alta",
+    "share": 0.5
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "sag",
+    "label": "La cadera se hunde",
+    "region": "hips"
+   },
+   {
+    "id": "pike",
+    "label": "La cadera está demasiado alta",
+    "region": "hips"
+   },
+   {
+    "id": "neck",
+    "label": "La cabeza cae hacia delante",
+    "region": "neck"
+   }
+  ],
+  "frames": 90,
+  "fps": 30,
+  "set": "g_push",
+  "nameEn": "Push-Up Plus"
+ },
+ {
+  "id": "bodyweight-knee-push-ups",
+  "name": "Flexiones con rodillas apoyadas",
+  "muscles": [
+   {
+    "name": "Pectoral",
+    "share": 1.0
+   },
+   {
+    "name": "Tríceps",
+    "share": 0.8
+   },
+   {
+    "name": "Deltoides anterior",
+    "share": 0.7
+   },
+   {
+    "name": "Core",
+    "share": 0.4
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "sag",
+    "label": "La cadera se hunde",
+    "region": "hips"
+   },
+   {
+    "id": "pike",
+    "label": "La cadera está demasiado alta",
+    "region": "hips"
+   },
+   {
+    "id": "half",
+    "label": "Solo se baja la mitad",
+    "region": "elbows"
+   }
+  ],
+  "frames": 90,
+  "fps": 30,
+  "set": "g_push",
+  "nameEn": "Bodyweight Knee Push Ups"
+ },
+ {
+  "id": "incline-push-up",
+  "name": "Flexiones inclinadas",
+  "muscles": [
+   {
+    "name": "Pectoral",
+    "share": 1.0
+   },
+   {
+    "name": "Tríceps",
+    "share": 0.8
+   },
+   {
+    "name": "Deltoides anterior",
+    "share": 0.7
+   },
+   {
+    "name": "Core",
+    "share": 0.4
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "sag",
+    "label": "La cadera se hunde",
+    "region": "hips"
+   },
+   {
+    "id": "pike",
+    "label": "La cadera está demasiado alta",
+    "region": "hips"
+   },
+   {
+    "id": "half",
+    "label": "Solo se baja la mitad",
+    "region": "elbows"
+   }
+  ],
+  "frames": 90,
+  "fps": 30,
+  "set": "g_push",
+  "nameEn": "Incline Push Up"
+ },
+ {
+  "id": "floor-press",
+  "name": "Floor press",
+  "muscles": [
+   {
+    "name": "Tríceps",
+    "share": 1.0
+   },
+   {
+    "name": "Pectoral",
+    "share": 0.9
+   },
+   {
+    "name": "Deltoides anterior",
+    "share": 0.5
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "flare",
+    "label": "Los codos se abren hacia fuera",
+    "region": "elbows"
+   },
+   {
+    "id": "half",
+    "label": "Solo se baja la mitad",
+    "region": "chest"
+   }
+  ],
+  "frames": 102,
+  "fps": 30,
+  "set": "f_bench",
+  "nameEn": "Floor Press"
+ },
+ {
+  "id": "parallel-bar-dips",
+  "name": "Fondos en paralelas",
+  "muscles": [
+   {
+    "name": "Pectoral",
+    "share": 1.0
+   },
+   {
+    "name": "Tríceps",
+    "share": 0.9
+   },
+   {
+    "name": "Deltoides anterior",
+    "share": 0.6
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "half",
+    "label": "Solo se baja la mitad",
+    "region": "elbows"
+   },
+   {
+    "id": "shrug",
+    "label": "Los hombros suben hacia las orejas",
+    "region": "shoulders"
+   },
+   {
+    "id": "flare",
+    "label": "Los codos se abren hacia fuera",
+    "region": "elbows"
+   }
+  ],
+  "frames": 96,
+  "fps": 30,
+  "set": "g_push",
+  "nameEn": "Parallel Bar Dips"
+ },
+ {
+  "id": "frog-pump",
+  "name": "Frog pump",
+  "muscles": [
+   {
+    "name": "Glúteos",
+    "share": 1.0
+   },
+   {
+    "name": "Abductores",
+    "share": 0.4
+   },
+   {
+    "name": "Aductores",
+    "share": 0.4
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "half",
+    "label": "La cadera se queda demasiado baja",
+    "region": "hips"
+   },
+   {
+    "id": "arch",
+    "label": "La zona lumbar se arquea",
+    "region": "back"
+   },
+   {
+    "id": "tempo",
+    "label": "Se hacen las repeticiones con prisa",
+    "region": "torso"
+   }
+  ],
+  "frames": 78,
+  "fps": 30,
+  "set": "d_hinge",
+  "nameEn": "Frog Pump"
+ },
+ {
+  "id": "cat-camel",
+  "name": "Gato-camello",
+  "muscles": [
+   {
+    "name": "Core",
+    "share": 1.0
+   },
+   {
+    "name": "Zona lumbar",
+    "share": 0.8
+   },
+   {
+    "name": "Espalda alta",
+    "share": 0.6
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "half",
+    "label": "La espalda se mueve muy poco",
+    "region": "back"
+   },
+   {
+    "id": "tempo",
+    "label": "Se hacen las repeticiones con prisa",
+    "region": "torso"
+   }
+  ],
+  "frames": 150,
+  "fps": 30,
+  "set": "q_mobility",
+  "nameEn": "Cat Camel"
+ },
+ {
+  "id": "kettlebell-halo",
+  "name": "Halo con kettlebell",
+  "muscles": [
+   {
+    "name": "Deltoides anterior",
+    "share": 1.0
+   },
+   {
+    "name": "Deltoides lateral",
+    "share": 0.7
+   },
+   {
+    "name": "Core",
+    "share": 0.6
+   },
+   {
+    "name": "Tríceps",
+    "share": 0.4
+   },
+   {
+    "name": "Espalda alta",
+    "share": 0.4
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "arch",
+    "label": "La zona lumbar se arquea",
+    "region": "back"
+   },
+   {
+    "id": "neck",
+    "label": "La cabeza cae hacia delante",
+    "region": "neck"
+   },
+   {
+    "id": "tempo",
+    "label": "Se hacen las repeticiones con prisa",
+    "region": "torso"
+   }
+  ],
+  "frames": 114,
+  "fps": 30,
+  "set": "i_raise",
+  "nameEn": "Kettlebell Halo"
+ },
+ {
+  "id": "b-stance-hip-thrust",
+  "name": "Hip thrust con apoyo asimétrico (B-stance)",
+  "muscles": [
+   {
+    "name": "Glúteos",
+    "share": 1.0
+   },
+   {
+    "name": "Isquiosurales",
+    "share": 0.7
+   },
+   {
+    "name": "Cuádriceps",
+    "share": 0.3
+   },
+   {
+    "name": "Core",
+    "share": 0.3
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "half",
+    "label": "La cadera se queda demasiado baja",
+    "region": "hips"
+   },
+   {
+    "id": "arch",
+    "label": "La zona lumbar se arquea",
+    "region": "back"
+   },
+   {
+    "id": "tempo",
+    "label": "Se hacen las repeticiones con prisa",
+    "region": "torso"
+   }
+  ],
+  "frames": 102,
+  "fps": 30,
+  "set": "d_hinge",
+  "nameEn": "B-Stance Hip Thrust"
+ },
+ {
+  "id": "barbell-hip-thrust",
+  "name": "Hip thrust con barra",
+  "muscles": [
+   {
+    "name": "Glúteos",
+    "share": 1.0
+   },
+   {
+    "name": "Isquiosurales",
+    "share": 0.7
+   },
+   {
+    "name": "Cuádriceps",
+    "share": 0.3
+   },
+   {
+    "name": "Core",
+    "share": 0.3
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "half",
+    "label": "La cadera se queda demasiado baja",
+    "region": "hips"
+   },
+   {
+    "id": "arch",
+    "label": "La zona lumbar se arquea",
+    "region": "back"
+   },
+   {
+    "id": "tempo",
+    "label": "Se hacen las repeticiones con prisa",
+    "region": "torso"
+   }
+  ],
+  "frames": 102,
+  "fps": 30,
+  "set": "d_hinge",
+  "nameEn": "Barbell Hip Thrust"
+ },
+ {
+  "id": "single-leg-hip-thrust",
+  "name": "Hip thrust unilateral",
+  "muscles": [
+   {
+    "name": "Glúteos",
+    "share": 1.0
+   },
+   {
+    "name": "Isquiosurales",
+    "share": 0.8
+   },
+   {
+    "name": "Core",
+    "share": 0.4
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "half",
+    "label": "La cadera se queda demasiado baja",
+    "region": "hips"
+   },
+   {
+    "id": "arch",
+    "label": "La zona lumbar se arquea",
+    "region": "back"
+   },
+   {
+    "id": "tempo",
+    "label": "Se hacen las repeticiones con prisa",
+    "region": "torso"
+   }
+  ],
+  "frames": 102,
+  "fps": 30,
+  "set": "d_hinge",
+  "nameEn": "Single-Leg Hip Thrust"
+ },
+ {
+  "id": "timed-side-hop-test",
+  "name": "Hop lateral",
+  "muscles": [
+   {
+    "name": "Gemelos",
+    "share": 1.0
+   },
+   {
+    "name": "Abductores",
+    "share": 0.7
+   },
+   {
+    "name": "Cuádriceps",
+    "share": 0.7
+   },
+   {
+    "name": "Glúteos",
+    "share": 0.6
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "knees",
+    "label": "Las rodillas se meten hacia dentro",
+    "region": "knees"
+   },
+   {
+    "id": "stiff",
+    "label": "Se aterriza con las piernas rígidas",
+    "region": "knees"
+   },
+   {
+    "id": "lean",
+    "label": "El pecho se cae hacia delante",
+    "region": "torso"
+   }
+  ],
+  "frames": 39,
+  "fps": 30,
+  "set": "n_power",
+  "nameEn": "Timed Side Hop Test"
+ },
+ {
+  "id": "single-leg-hop",
+  "name": "Hop unilateral",
+  "muscles": [
+   {
+    "name": "Gemelos",
+    "share": 1.0
+   },
+   {
+    "name": "Cuádriceps",
+    "share": 0.8
+   },
+   {
+    "name": "Glúteos",
+    "share": 0.7
+   },
+   {
+    "name": "Abductores",
+    "share": 0.5
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "knees",
+    "label": "Las rodillas se meten hacia dentro",
+    "region": "knees"
+   },
+   {
+    "id": "stiff",
+    "label": "Se aterriza con las piernas rígidas",
+    "region": "knees"
+   },
+   {
+    "id": "lean",
+    "label": "El pecho se cae hacia delante",
+    "region": "torso"
+   }
+  ],
+  "frames": 28,
+  "fps": 30,
+  "set": "n_power",
+  "nameEn": "Single Leg Hop"
+ },
+ {
+  "id": "lat-pulldown",
+  "name": "Jalón al pecho",
+  "muscles": [
+   {
+    "name": "Dorsales",
+    "share": 1.0
+   },
+   {
+    "name": "Espalda alta",
+    "share": 0.7
+   },
+   {
+    "name": "Bíceps",
+    "share": 0.6
+   },
+   {
+    "name": "Deltoides posterior",
+    "share": 0.4
+   },
+   {
+    "name": "Antebrazos",
+    "share": 0.4
+   },
+   {
+    "name": "Trapecio",
+    "share": 0.3
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "swing",
+    "label": "Se inclina mucho hacia atrás",
+    "region": "back"
+   },
+   {
+    "id": "half",
+    "label": "La barra se queda demasiado alta",
+    "region": "elbows"
+   },
+   {
+    "id": "shrug",
+    "label": "Los hombros suben hacia las orejas",
+    "region": "shoulders"
+   }
+  ],
+  "frames": 102,
+  "fps": 30,
+  "set": "l_pulls",
+  "nameEn": "Lat Pulldown"
+ },
+ {
+  "id": "2-to-1-landing",
+  "name": "Landing con salto a dos piernas y caída a una",
+  "muscles": [
+   {
+    "name": "Cuádriceps",
+    "share": 1.0
+   },
+   {
+    "name": "Glúteos",
+    "share": 0.9
+   },
+   {
+    "name": "Gemelos",
+    "share": 0.8
+   },
+   {
+    "name": "Isquiosurales",
+    "share": 0.5
+   },
+   {
+    "name": "Core",
+    "share": 0.3
+   },
+   {
+    "name": "Abductores",
+    "share": 0.5
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "knees",
+    "label": "Las rodillas se meten hacia dentro",
+    "region": "knees"
+   },
+   {
+    "id": "stiff",
+    "label": "Se aterriza con las piernas rígidas",
+    "region": "knees"
+   },
+   {
+    "id": "lean",
+    "label": "El pecho se cae hacia delante",
+    "region": "torso"
+   }
+  ],
+  "frames": 138,
+  "fps": 30,
+  "set": "n_power",
+  "nameEn": "2-to-1 Landing"
+ },
+ {
+  "id": "snap-down-landing",
+  "name": "Landing con snap down",
+  "muscles": [
+   {
+    "name": "Cuádriceps",
+    "share": 1.0
+   },
+   {
+    "name": "Glúteos",
+    "share": 0.9
+   },
+   {
+    "name": "Gemelos",
+    "share": 0.8
+   },
+   {
+    "name": "Isquiosurales",
+    "share": 0.5
+   },
+   {
+    "name": "Core",
+    "share": 0.3
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "knees",
+    "label": "Las rodillas se meten hacia dentro",
+    "region": "knees"
+   },
+   {
+    "id": "stiff",
+    "label": "Se aterriza con las piernas rígidas",
+    "region": "knees"
+   },
+   {
+    "id": "lean",
+    "label": "El pecho se cae hacia delante",
+    "region": "torso"
+   }
+  ],
+  "frames": 108,
+  "fps": 30,
+  "set": "n_power",
+  "nameEn": "Snap Down Landing"
+ },
+ {
+  "id": "banded-monster-walk",
+  "name": "Monster walk con goma",
+  "muscles": [
+   {
+    "name": "Abductores",
+    "share": 1.0
+   },
+   {
+    "name": "Glúteos",
+    "share": 0.9
+   },
+   {
+    "name": "Cuádriceps",
+    "share": 0.5
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "side",
+    "label": "El cuerpo se inclina hacia atrás",
+    "region": "torso"
+   },
+   {
+    "id": "slouch",
+    "label": "La espalda alta se encorva",
+    "region": "back"
+   },
+   {
+    "id": "tempo",
+    "label": "Se hacen las repeticiones con prisa",
+    "region": "torso"
+   }
+  ],
+  "frames": 78,
+  "fps": 30,
+  "set": "e_glutes",
+  "nameEn": "Banded Monster Walk"
+ },
+ {
+  "id": "knee-to-wall-ankle-dorsiflexion-test",
+  "name": "Movilidad de tobillo: rodilla a la pared",
+  "muscles": [
+   {
+    "name": "Gemelos",
+    "share": 1.0
+   },
+   {
+    "name": "Tibial anterior",
+    "share": 0.5
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "heels",
+    "label": "El talón se despega del suelo",
+    "region": "feet"
+   },
+   {
+    "id": "knees",
+    "label": "La rodilla se mete hacia dentro",
+    "region": "knees"
+   }
+  ],
+  "frames": 108,
+  "fps": 30,
+  "set": "q_mobility",
+  "nameEn": "Knee to Wall Ankle Dorsiflexion Test"
+ },
+ {
+  "id": "banded-ankle-dorsiflexion-mobilization",
+  "name": "Movilización de dorsiflexión de tobillo con goma",
+  "muscles": [
+   {
+    "name": "Gemelos",
+    "share": 1.0
+   },
+   {
+    "name": "Tibial anterior",
+    "share": 0.6
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "heels",
+    "label": "El talón se despega del suelo",
+    "region": "feet"
+   },
+   {
+    "id": "knees",
+    "label": "La rodilla se mete hacia dentro",
+    "region": "knees"
+   }
+  ],
+  "frames": 96,
+  "fps": 30,
+  "set": "q_mobility",
+  "nameEn": "Banded Ankle Dorsiflexion Mobilization"
+ },
+ {
+  "id": "open-book-rotation",
+  "name": "Open book (rotación torácica)",
+  "muscles": [
+   {
+    "name": "Oblicuos",
+    "share": 1.0
+   },
+   {
+    "name": "Espalda alta",
+    "share": 0.6
+   },
+   {
+    "name": "Pectoral",
+    "share": 0.5
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "hips",
+    "label": "La cadera rota hacia atrás junto con el pecho",
+    "region": "hips"
+   },
+   {
+    "id": "half",
+    "label": "No se llega lo suficientemente lejos",
+    "region": "torso"
+   },
+   {
+    "id": "tempo",
+    "label": "Se hacen las repeticiones con prisa",
+    "region": "torso"
+   }
+  ],
+  "frames": 192,
+  "fps": 30,
+  "set": "q_mobility",
+  "nameEn": "Open Book Rotation"
+ },
+ {
+  "id": "dumbbell-farmer-carry",
+  "name": "Paseo del granjero con mancuernas",
+  "muscles": [
+   {
+    "name": "Antebrazos",
+    "share": 1.0
+   },
+   {
+    "name": "Trapecio",
+    "share": 0.8
+   },
+   {
+    "name": "Core",
+    "share": 0.7
+   },
+   {
+    "name": "Glúteos",
+    "share": 0.4
+   },
+   {
+    "name": "Cuádriceps",
+    "share": 0.4
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "side",
+    "label": "El cuerpo se inclina hacia un lado",
+    "region": "torso"
+   },
+   {
+    "id": "slouch",
+    "label": "La espalda alta se encorva",
+    "region": "back"
+   },
+   {
+    "id": "shrug",
+    "label": "Los hombros suben hacia las orejas",
+    "region": "shoulders"
+   }
+  ],
+  "frames": 84,
+  "fps": 30,
+  "set": "d_hinge",
+  "nameEn": "Dumbbell Farmer Carry"
+ },
+ {
+  "id": "bear-crawl",
+  "name": "Paseo del oso",
+  "muscles": [
+   {
+    "name": "Core",
+    "share": 1.0
+   },
+   {
+    "name": "Deltoides anterior",
+    "share": 0.8
+   },
+   {
+    "name": "Cuádriceps",
+    "share": 0.8
+   },
+   {
+    "name": "Tríceps",
+    "share": 0.5
+   },
+   {
+    "name": "Glúteos",
+    "share": 0.4
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "pike",
+    "label": "La cadera está demasiado alta",
+    "region": "hips"
+   },
+   {
+    "id": "neck",
+    "label": "La cabeza cae hacia delante",
+    "region": "neck"
+   }
+  ],
+  "frames": 57,
+  "fps": 30,
+  "set": "m_core",
+  "nameEn": "Bear Crawl"
+ },
+ {
+  "id": "barbell-deadlift",
+  "name": "Peso muerto con barra",
+  "muscles": [
+   {
+    "name": "Glúteos",
+    "share": 1.0
+   },
+   {
+    "name": "Isquiosurales",
+    "share": 0.9
+   },
+   {
+    "name": "Zona lumbar",
+    "share": 0.75
+   },
+   {
+    "name": "Cuádriceps",
+    "share": 0.6
+   },
+   {
+    "name": "Espalda alta",
+    "share": 0.45
+   },
+   {
+    "name": "Trapecio",
+    "share": 0.4
+   },
+   {
+    "name": "Antebrazos",
+    "share": 0.4
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "back",
+    "label": "La espalda se redondea",
+    "region": "back"
+   },
+   {
+    "id": "squat",
+    "label": "La cadera empieza demasiado baja",
+    "region": "hips"
+   },
+   {
+    "id": "over",
+    "label": "Se inclina hacia atrás arriba",
+    "region": "back"
+   }
+  ],
+  "frames": 126,
+  "fps": 30,
+  "set": "d_hinge",
+  "nameEn": "Barbell Deadlift"
+ },
+ {
+  "id": "trap-bar-deadlift",
+  "name": "Peso muerto con barra hexagonal",
+  "muscles": [
+   {
+    "name": "Cuádriceps",
+    "share": 1.0
+   },
+   {
+    "name": "Glúteos",
+    "share": 0.95
+   },
+   {
+    "name": "Isquiosurales",
+    "share": 0.6
+   },
+   {
+    "name": "Trapecio",
+    "share": 0.5
+   },
+   {
+    "name": "Zona lumbar",
+    "share": 0.5
+   },
+   {
+    "name": "Antebrazos",
+    "share": 0.4
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "back",
+    "label": "La espalda se redondea",
+    "region": "back"
+   },
+   {
+    "id": "squat",
+    "label": "La cadera empieza demasiado baja",
+    "region": "hips"
+   },
+   {
+    "id": "over",
+    "label": "Se inclina hacia atrás arriba",
+    "region": "back"
+   }
+  ],
+  "frames": 120,
+  "fps": 30,
+  "set": "d_hinge",
+  "nameEn": "Trap Bar Deadlift"
+ },
+ {
+  "id": "barbell-romanian-deadlift",
+  "name": "Peso muerto rumano con barra",
+  "muscles": [
+   {
+    "name": "Isquiosurales",
+    "share": 1.0
+   },
+   {
+    "name": "Glúteos",
+    "share": 0.9
+   },
+   {
+    "name": "Zona lumbar",
+    "share": 0.65
+   },
+   {
+    "name": "Aductores",
+    "share": 0.4
+   },
+   {
+    "name": "Antebrazos",
+    "share": 0.35
+   },
+   {
+    "name": "Espalda alta",
+    "share": 0.3
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "back",
+    "label": "La espalda se redondea",
+    "region": "back"
+   },
+   {
+    "id": "squat",
+    "label": "Se hace sentadilla en vez de bisagra de cadera",
+    "region": "knees"
+   },
+   {
+    "id": "over",
+    "label": "Se inclina hacia atrás arriba",
+    "region": "back"
+   }
+  ],
+  "frames": 120,
+  "fps": 30,
+  "set": "d_hinge",
+  "nameEn": "Barbell Romanian Deadlift"
+ },
+ {
+  "id": "kettlebell-romanian-deadlift",
+  "name": "Peso muerto rumano con kettlebell",
+  "muscles": [
+   {
+    "name": "Isquiosurales",
+    "share": 1.0
+   },
+   {
+    "name": "Glúteos",
+    "share": 0.9
+   },
+   {
+    "name": "Zona lumbar",
+    "share": 0.65
+   },
+   {
+    "name": "Aductores",
+    "share": 0.4
+   },
+   {
+    "name": "Antebrazos",
+    "share": 0.35
+   },
+   {
+    "name": "Espalda alta",
+    "share": 0.3
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "back",
+    "label": "La espalda se redondea",
+    "region": "back"
+   },
+   {
+    "id": "squat",
+    "label": "Se hace sentadilla en vez de bisagra de cadera",
+    "region": "knees"
+   },
+   {
+    "id": "over",
+    "label": "Se inclina hacia atrás arriba",
+    "region": "back"
+   }
+  ],
+  "frames": 120,
+  "fps": 30,
+  "set": "d_hinge",
+  "nameEn": "Kettlebell Romanian Deadlift"
+ },
+ {
+  "id": "dumbbell-stiff-leg-deadlift",
+  "name": "Peso muerto rumano con mancuernas",
+  "muscles": [
+   {
+    "name": "Isquiosurales",
+    "share": 1.0
+   },
+   {
+    "name": "Glúteos",
+    "share": 0.9
+   },
+   {
+    "name": "Zona lumbar",
+    "share": 0.65
+   },
+   {
+    "name": "Aductores",
+    "share": 0.4
+   },
+   {
+    "name": "Antebrazos",
+    "share": 0.35
+   },
+   {
+    "name": "Espalda alta",
+    "share": 0.3
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "back",
+    "label": "La espalda se redondea",
+    "region": "back"
+   },
+   {
+    "id": "squat",
+    "label": "Se hace sentadilla en vez de bisagra de cadera",
+    "region": "knees"
+   },
+   {
+    "id": "over",
+    "label": "Se inclina hacia atrás arriba",
+    "region": "back"
+   }
+  ],
+  "frames": 120,
+  "fps": 30,
+  "set": "d_hinge",
+  "nameEn": "Dumbbell Stiff Leg Deadlift"
+ },
+ {
+  "id": "single-leg-dumbbell-romanian-deadlift",
+  "name": "Peso muerto rumano unilateral con mancuerna",
+  "muscles": [
+   {
+    "name": "Isquiosurales",
+    "share": 1.0
+   },
+   {
+    "name": "Glúteos",
+    "share": 0.9
+   },
+   {
+    "name": "Zona lumbar",
+    "share": 0.65
+   },
+   {
+    "name": "Aductores",
+    "share": 0.4
+   },
+   {
+    "name": "Antebrazos",
+    "share": 0.35
+   },
+   {
+    "name": "Espalda alta",
+    "share": 0.3
+   },
+   {
+    "name": "Abductores",
+    "share": 0.4
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "back",
+    "label": "La espalda se redondea",
+    "region": "back"
+   },
+   {
+    "id": "squat",
+    "label": "Se hace sentadilla en vez de bisagra de cadera",
+    "region": "knees"
+   },
+   {
+    "id": "over",
+    "label": "Se inclina hacia atrás arriba",
+    "region": "back"
+   }
+  ],
+  "frames": 132,
+  "fps": 30,
+  "set": "d_hinge",
+  "nameEn": "Single-Leg Dumbbell Romanian Deadlift"
+ },
+ {
+  "id": "kickstand-dumbbell-romanian-deadlift",
+  "name": "Peso muerto split con mancuerna (kickstand)",
+  "muscles": [
+   {
+    "name": "Isquiosurales",
+    "share": 1.0
+   },
+   {
+    "name": "Glúteos",
+    "share": 0.9
+   },
+   {
+    "name": "Zona lumbar",
+    "share": 0.65
+   },
+   {
+    "name": "Aductores",
+    "share": 0.4
+   },
+   {
+    "name": "Antebrazos",
+    "share": 0.35
+   },
+   {
+    "name": "Espalda alta",
+    "share": 0.3
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "back",
+    "label": "La espalda se redondea",
+    "region": "back"
+   },
+   {
+    "id": "squat",
+    "label": "Se hace sentadilla en vez de bisagra de cadera",
+    "region": "knees"
+   },
+   {
+    "id": "over",
+    "label": "Se inclina hacia atrás arriba",
+    "region": "back"
+   }
+  ],
+  "frames": 120,
+  "fps": 30,
+  "set": "d_hinge",
+  "nameEn": "Kickstand Dumbbell Romanian Deadlift"
+ },
+ {
+  "id": "copenhagen-plank",
+  "name": "Plancha Copenhagen",
+  "muscles": [
+   {
+    "name": "Aductores",
+    "share": 1.0
+   },
+   {
+    "name": "Oblicuos",
+    "share": 0.8
+   },
+   {
+    "name": "Core",
+    "share": 0.7
+   },
+   {
+    "name": "Glúteos",
+    "share": 0.3
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "sag",
+    "label": "La cadera cae",
+    "region": "hips"
+   },
+   {
+    "id": "roll",
+    "label": "El pecho se va hacia delante",
+    "region": "torso"
+   },
+   {
+    "id": "neck",
+    "label": "La cabeza cae hacia delante",
+    "region": "neck"
+   }
+  ],
+  "frames": 108,
+  "fps": 30,
+  "set": "m_core",
+  "nameEn": "Copenhagen Plank"
+ },
+ {
+  "id": "front-plank-on-elbows",
+  "name": "Plancha frontal sobre antebrazos",
+  "muscles": [
+   {
+    "name": "Core",
+    "share": 1.0
+   },
+   {
+    "name": "Deltoides anterior",
+    "share": 0.4
+   },
+   {
+    "name": "Glúteos",
+    "share": 0.3
+   },
+   {
+    "name": "Cuádriceps",
+    "share": 0.3
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "sag",
+    "label": "La cadera se hunde",
+    "region": "hips"
+   },
+   {
+    "id": "pike",
+    "label": "La cadera está demasiado alta",
+    "region": "hips"
+   },
+   {
+    "id": "neck",
+    "label": "La cabeza cae hacia delante",
+    "region": "neck"
+   }
+  ],
+  "frames": 120,
+  "fps": 30,
+  "set": "m_core",
+  "nameEn": "Front Plank on Elbows"
+ },
+ {
+  "id": "elbow-side-plank",
+  "name": "Plancha lateral sobre antebrazo",
+  "muscles": [
+   {
+    "name": "Oblicuos",
+    "share": 1.0
+   },
+   {
+    "name": "Core",
+    "share": 0.9
+   },
+   {
+    "name": "Glúteos",
+    "share": 0.4
+   },
+   {
+    "name": "Abductores",
+    "share": 0.5
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "sag",
+    "label": "La cadera cae",
+    "region": "hips"
+   },
+   {
+    "id": "roll",
+    "label": "El pecho se va hacia delante",
+    "region": "torso"
+   },
+   {
+    "id": "neck",
+    "label": "La cabeza cae hacia delante",
+    "region": "neck"
+   }
+  ],
+  "frames": 120,
+  "fps": 30,
+  "set": "m_core",
+  "nameEn": "Elbow Side Plank"
+ },
+ {
+  "id": "hand-plank",
+  "name": "Plancha sobre manos",
+  "muscles": [
+   {
+    "name": "Core",
+    "share": 1.0
+   },
+   {
+    "name": "Deltoides anterior",
+    "share": 0.5
+   },
+   {
+    "name": "Tríceps",
+    "share": 0.3
+   },
+   {
+    "name": "Glúteos",
+    "share": 0.3
+   },
+   {
+    "name": "Cuádriceps",
+    "share": 0.3
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "sag",
+    "label": "La cadera se hunde",
+    "region": "hips"
+   },
+   {
+    "id": "pike",
+    "label": "La cadera está demasiado alta",
+    "region": "hips"
+   },
+   {
+    "id": "neck",
+    "label": "La cabeza cae hacia delante",
+    "region": "neck"
+   }
+  ],
+  "frames": 120,
+  "fps": 30,
+  "set": "m_core",
+  "nameEn": "Hand Plank"
+ },
+ {
+  "id": "pogo-hops",
+  "name": "Pogo jumps",
+  "muscles": [
+   {
+    "name": "Gemelos",
+    "share": 1.0
+   },
+   {
+    "name": "Cuádriceps",
+    "share": 0.4
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "slouch",
+    "label": "La espalda alta se encorva",
+    "region": "back"
+   },
+   {
+    "id": "stiff",
+    "label": "Se aterriza con las piernas rígidas",
+    "region": "knees"
+   },
+   {
+    "id": "lean",
+    "label": "El pecho se cae hacia delante",
+    "region": "torso"
+   }
+  ],
+  "frames": 19,
+  "fps": 30,
+  "set": "n_power",
+  "nameEn": "Pogo Hops"
+ },
+ {
+  "id": "pallof-press",
+  "name": "Press Pallof",
+  "muscles": [
+   {
+    "name": "Oblicuos",
+    "share": 1.0
+   },
+   {
+    "name": "Core",
+    "share": 0.9
+   },
+   {
+    "name": "Deltoides anterior",
+    "share": 0.3
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "twist",
+    "label": "El tronco cede ante el tirón",
+    "region": "torso"
+   },
+   {
+    "id": "slouch",
+    "label": "La espalda alta se encorva",
+    "region": "back"
+   },
+   {
+    "id": "half",
+    "label": "Los brazos no se estiran del todo",
+    "region": "elbows"
+   }
+  ],
+  "frames": 108,
+  "fps": 30,
+  "set": "m_core",
+  "nameEn": "Pallof Press"
+ },
+ {
+  "id": "standing-alternating-dumbbell-overhead-press",
+  "name": "Press alterno de pie con mancuernas",
+  "muscles": [
+   {
+    "name": "Deltoides anterior",
+    "share": 1.0
+   },
+   {
+    "name": "Deltoides lateral",
+    "share": 0.7
+   },
+   {
+    "name": "Tríceps",
+    "share": 0.7
+   },
+   {
+    "name": "Trapecio",
+    "share": 0.3
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "arch",
+    "label": "La zona lumbar se arquea",
+    "region": "back"
+   },
+   {
+    "id": "half",
+    "label": "Los brazos se quedan cortos",
+    "region": "elbows"
+   },
+   {
+    "id": "front",
+    "label": "El peso se va hacia delante",
+    "region": "arms"
+   }
+  ],
+  "frames": 162,
+  "fps": 30,
+  "set": "h_press",
+  "nameEn": "Standing Alternating Dumbbell Overhead Press"
+ },
+ {
+  "id": "barbell-close-grip-bench-press",
+  "name": "Press banca agarre cerrado con barra",
+  "muscles": [
+   {
+    "name": "Tríceps",
+    "share": 1.0
+   },
+   {
+    "name": "Pectoral",
+    "share": 0.7
+   },
+   {
+    "name": "Deltoides anterior",
+    "share": 0.5
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "flare",
+    "label": "Los codos se abren hacia fuera",
+    "region": "elbows"
+   },
+   {
+    "id": "half",
+    "label": "Solo se baja la mitad",
+    "region": "chest"
+   },
+   {
+    "id": "hips",
+    "label": "La cadera se despega del banco",
+    "region": "hips"
+   }
+  ],
+  "frames": 108,
+  "fps": 30,
+  "set": "f_bench",
+  "nameEn": "Barbell Close Grip Bench Press"
+ },
+ {
+  "id": "barbell-bench-press",
+  "name": "Press banca con barra",
+  "muscles": [
+   {
+    "name": "Pectoral",
+    "share": 1.0
+   },
+   {
+    "name": "Deltoides anterior",
+    "share": 0.6
+   },
+   {
+    "name": "Tríceps",
+    "share": 0.6
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "flare",
+    "label": "Los codos se abren hacia fuera",
+    "region": "elbows"
+   },
+   {
+    "id": "half",
+    "label": "Solo se baja la mitad",
+    "region": "chest"
+   },
+   {
+    "id": "hips",
+    "label": "La cadera se despega del banco",
+    "region": "hips"
+   }
+  ],
+  "frames": 108,
+  "fps": 30,
+  "set": "f_bench",
+  "nameEn": "Barbell Bench Press"
+ },
+ {
+  "id": "dumbbell-bench-press",
+  "name": "Press banca con mancuernas",
+  "muscles": [
+   {
+    "name": "Pectoral",
+    "share": 1.0
+   },
+   {
+    "name": "Deltoides anterior",
+    "share": 0.6
+   },
+   {
+    "name": "Tríceps",
+    "share": 0.6
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "flare",
+    "label": "Los codos se abren hacia fuera",
+    "region": "elbows"
+   },
+   {
+    "id": "half",
+    "label": "Solo se baja la mitad",
+    "region": "chest"
+   },
+   {
+    "id": "hips",
+    "label": "La cadera se despega del banco",
+    "region": "hips"
+   }
+  ],
+  "frames": 102,
+  "fps": 30,
+  "set": "f_bench",
+  "nameEn": "Dumbbell Bench Press"
+ },
+ {
+  "id": "cable-chest-press",
+  "name": "Press de pecho en polea",
+  "muscles": [
+   {
+    "name": "Pectoral",
+    "share": 1.0
+   },
+   {
+    "name": "Deltoides anterior",
+    "share": 0.6
+   },
+   {
+    "name": "Tríceps",
+    "share": 0.6
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "half",
+    "label": "Solo se hace la mitad del recorrido",
+    "region": "elbows"
+   },
+   {
+    "id": "shrug",
+    "label": "Los hombros suben hacia las orejas",
+    "region": "shoulders"
+   },
+   {
+    "id": "flare",
+    "label": "Los codos se abren hacia fuera",
+    "region": "elbows"
+   }
+  ],
+  "frames": 96,
+  "fps": 30,
+  "set": "h_press",
+  "nameEn": "Cable Chest Press"
+ },
+ {
+  "id": "cable-standing-single-arm-chest-press",
+  "name": "Press de pecho unilateral de pie en polea",
+  "muscles": [
+   {
+    "name": "Pectoral",
+    "share": 1.0
+   },
+   {
+    "name": "Deltoides anterior",
+    "share": 0.6
+   },
+   {
+    "name": "Tríceps",
+    "share": 0.6
+   },
+   {
+    "name": "Core",
+    "share": 0.4
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "half",
+    "label": "Solo se hace la mitad del recorrido",
+    "region": "elbows"
+   },
+   {
+    "id": "shrug",
+    "label": "Los hombros suben hacia las orejas",
+    "region": "shoulders"
+   },
+   {
+    "id": "flare",
+    "label": "Los codos se abren hacia fuera",
+    "region": "elbows"
+   }
+  ],
+  "frames": 96,
+  "fps": 30,
+  "set": "h_press",
+  "nameEn": "Cable Standing Single Arm Chest Press"
+ },
+ {
+  "id": "ez-bar-skullcrusher",
+  "name": "Press francés con barra EZ",
+  "muscles": [
+   {
+    "name": "Tríceps",
+    "share": 1.0
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "wide",
+    "label": "Los codos se separan",
+    "region": "elbows"
+   },
+   {
+    "id": "half",
+    "label": "Solo se hace la mitad del recorrido",
+    "region": "elbows"
+   },
+   {
+    "id": "hips",
+    "label": "La cadera se despega del banco",
+    "region": "hips"
+   }
+  ],
+  "frames": 102,
+  "fps": 30,
+  "set": "f_bench",
+  "nameEn": "EZ Bar Skullcrusher"
+ },
+ {
+  "id": "barbell-incline-bench-press",
+  "name": "Press inclinado con barra",
+  "muscles": [
+   {
+    "name": "Pectoral",
+    "share": 0.9
+   },
+   {
+    "name": "Deltoides anterior",
+    "share": 0.8
+   },
+   {
+    "name": "Tríceps",
+    "share": 0.6
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "flare",
+    "label": "Los codos se abren hacia fuera",
+    "region": "elbows"
+   },
+   {
+    "id": "half",
+    "label": "Solo se baja la mitad",
+    "region": "chest"
+   }
+  ],
+  "frames": 108,
+  "fps": 30,
+  "set": "f_bench",
+  "nameEn": "Barbell Incline Bench Press"
+ },
+ {
+  "id": "dumbbell-incline-bench-press",
+  "name": "Press inclinado con mancuernas",
+  "muscles": [
+   {
+    "name": "Pectoral",
+    "share": 0.9
+   },
+   {
+    "name": "Deltoides anterior",
+    "share": 0.8
+   },
+   {
+    "name": "Tríceps",
+    "share": 0.6
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "flare",
+    "label": "Los codos se abren hacia fuera",
+    "region": "elbows"
+   },
+   {
+    "id": "half",
+    "label": "Solo se baja la mitad",
+    "region": "chest"
+   }
+  ],
+  "frames": 102,
+  "fps": 30,
+  "set": "f_bench",
+  "nameEn": "Dumbbell Incline Bench Press"
+ },
+ {
+  "id": "landmine-press",
+  "name": "Press landmine",
+  "muscles": [
+   {
+    "name": "Deltoides anterior",
+    "share": 1.0
+   },
+   {
+    "name": "Pectoral",
+    "share": 0.7
+   },
+   {
+    "name": "Tríceps",
+    "share": 0.7
+   },
+   {
+    "name": "Core",
+    "share": 0.4
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "arch",
+    "label": "La zona lumbar se arquea",
+    "region": "back"
+   },
+   {
+    "id": "half",
+    "label": "El brazo se queda corto",
+    "region": "elbows"
+   },
+   {
+    "id": "tempo",
+    "label": "Se hacen las repeticiones con prisa",
+    "region": "torso"
+   }
+  ],
+  "frames": 96,
+  "fps": 30,
+  "set": "i_raise",
+  "nameEn": "Landmine Press"
+ },
+ {
+  "id": "single-arm-landmine-press",
+  "name": "Press landmine unilateral",
+  "muscles": [
+   {
+    "name": "Deltoides anterior",
+    "share": 1.0
+   },
+   {
+    "name": "Pectoral",
+    "share": 0.7
+   },
+   {
+    "name": "Tríceps",
+    "share": 0.7
+   },
+   {
+    "name": "Core",
+    "share": 0.5
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "arch",
+    "label": "La zona lumbar se arquea",
+    "region": "back"
+   },
+   {
+    "id": "half",
+    "label": "El brazo se queda corto",
+    "region": "elbows"
+   },
+   {
+    "id": "tempo",
+    "label": "Se hacen las repeticiones con prisa",
+    "region": "torso"
+   }
+  ],
+  "frames": 96,
+  "fps": 30,
+  "set": "i_raise",
+  "nameEn": "Single-Arm Landmine Press"
+ },
+ {
+  "id": "single-arm-dumbbell-overhead-press",
+  "name": "Press militar con mancuerna a una mano",
+  "muscles": [
+   {
+    "name": "Deltoides anterior",
+    "share": 1.0
+   },
+   {
+    "name": "Deltoides lateral",
+    "share": 0.7
+   },
+   {
+    "name": "Tríceps",
+    "share": 0.7
+   },
+   {
+    "name": "Trapecio",
+    "share": 0.3
+   },
+   {
+    "name": "Oblicuos",
+    "share": 0.3
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "arch",
+    "label": "La zona lumbar se arquea",
+    "region": "back"
+   },
+   {
+    "id": "half",
+    "label": "Los brazos se quedan cortos",
+    "region": "elbows"
+   },
+   {
+    "id": "tempo",
+    "label": "Se hacen las repeticiones con prisa",
+    "region": "torso"
+   }
+  ],
+  "frames": 96,
+  "fps": 30,
+  "set": "h_press",
+  "nameEn": "Single-Arm Dumbbell Overhead Press"
+ },
+ {
+  "id": "barbell-overhead-press",
+  "name": "Press militar de pie con barra",
+  "muscles": [
+   {
+    "name": "Deltoides anterior",
+    "share": 1.0
+   },
+   {
+    "name": "Deltoides lateral",
+    "share": 0.7
+   },
+   {
+    "name": "Tríceps",
+    "share": 0.7
+   },
+   {
+    "name": "Trapecio",
+    "share": 0.3
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "arch",
+    "label": "La zona lumbar se arquea",
+    "region": "back"
+   },
+   {
+    "id": "half",
+    "label": "Los brazos se quedan cortos",
+    "region": "elbows"
+   },
+   {
+    "id": "front",
+    "label": "El peso se va hacia delante",
+    "region": "arms"
+   }
+  ],
+  "frames": 102,
+  "fps": 30,
+  "set": "h_press",
+  "nameEn": "Barbell Overhead Press"
+ },
+ {
+  "id": "standing-dumbbell-overhead-press",
+  "name": "Press militar de pie con mancuernas",
+  "muscles": [
+   {
+    "name": "Deltoides anterior",
+    "share": 1.0
+   },
+   {
+    "name": "Deltoides lateral",
+    "share": 0.7
+   },
+   {
+    "name": "Tríceps",
+    "share": 0.7
+   },
+   {
+    "name": "Trapecio",
+    "share": 0.3
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "arch",
+    "label": "La zona lumbar se arquea",
+    "region": "back"
+   },
+   {
+    "id": "half",
+    "label": "Los brazos se quedan cortos",
+    "region": "elbows"
+   },
+   {
+    "id": "front",
+    "label": "El peso se va hacia delante",
+    "region": "arms"
+   }
+  ],
+  "frames": 96,
+  "fps": 30,
+  "set": "h_press",
+  "nameEn": "Standing Dumbbell Overhead Press"
+ },
+ {
+  "id": "seated-barbell-military-press",
+  "name": "Press militar sentado con barra",
+  "muscles": [
+   {
+    "name": "Deltoides anterior",
+    "share": 1.0
+   },
+   {
+    "name": "Deltoides lateral",
+    "share": 0.7
+   },
+   {
+    "name": "Tríceps",
+    "share": 0.7
+   },
+   {
+    "name": "Trapecio",
+    "share": 0.3
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "arch",
+    "label": "La zona lumbar se arquea",
+    "region": "back"
+   },
+   {
+    "id": "half",
+    "label": "Los brazos se quedan cortos",
+    "region": "elbows"
+   },
+   {
+    "id": "front",
+    "label": "El peso se va hacia delante",
+    "region": "arms"
+   }
+  ],
+  "frames": 102,
+  "fps": 30,
+  "set": "h_press",
+  "nameEn": "Seated Barbell Military Press"
+ },
+ {
+  "id": "dumbbell-seated-overhead-press",
+  "name": "Press militar sentado con mancuernas",
+  "muscles": [
+   {
+    "name": "Deltoides anterior",
+    "share": 1.0
+   },
+   {
+    "name": "Deltoides lateral",
+    "share": 0.7
+   },
+   {
+    "name": "Tríceps",
+    "share": 0.7
+   },
+   {
+    "name": "Trapecio",
+    "share": 0.3
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "arch",
+    "label": "La zona lumbar se arquea",
+    "region": "back"
+   },
+   {
+    "id": "half",
+    "label": "Los brazos se quedan cortos",
+    "region": "elbows"
+   },
+   {
+    "id": "front",
+    "label": "El peso se va hacia delante",
+    "region": "arms"
+   }
+  ],
+  "frames": 96,
+  "fps": 30,
+  "set": "h_press",
+  "nameEn": "Dumbbell Seated Overhead Press"
+ },
+ {
+  "id": "glute-bridge",
+  "name": "Puente de glúteo",
+  "muscles": [
+   {
+    "name": "Glúteos",
+    "share": 1.0
+   },
+   {
+    "name": "Isquiosurales",
+    "share": 0.7
+   },
+   {
+    "name": "Cuádriceps",
+    "share": 0.3
+   },
+   {
+    "name": "Core",
+    "share": 0.3
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "half",
+    "label": "La cadera se queda demasiado baja",
+    "region": "hips"
+   },
+   {
+    "id": "arch",
+    "label": "La zona lumbar se arquea",
+    "region": "back"
+   },
+   {
+    "id": "tempo",
+    "label": "Se hacen las repeticiones con prisa",
+    "region": "torso"
+   }
+  ],
+  "frames": 96,
+  "fps": 30,
+  "set": "d_hinge",
+  "nameEn": "Glute Bridge"
+ },
+ {
+  "id": "band-glute-bridge",
+  "name": "Puente de glúteo con goma",
+  "muscles": [
+   {
+    "name": "Glúteos",
+    "share": 1.0
+   },
+   {
+    "name": "Isquiosurales",
+    "share": 0.7
+   },
+   {
+    "name": "Cuádriceps",
+    "share": 0.3
+   },
+   {
+    "name": "Core",
+    "share": 0.3
+   },
+   {
+    "name": "Abductores",
+    "share": 0.6
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "half",
+    "label": "La cadera se queda demasiado baja",
+    "region": "hips"
+   },
+   {
+    "id": "arch",
+    "label": "La zona lumbar se arquea",
+    "region": "back"
+   },
+   {
+    "id": "tempo",
+    "label": "Se hacen las repeticiones con prisa",
+    "region": "torso"
+   }
+  ],
+  "frames": 96,
+  "fps": 30,
+  "set": "d_hinge",
+  "nameEn": "Band Glute Bridge"
+ },
+ {
+  "id": "single-leg-glute-bridge",
+  "name": "Puente de glúteo unilateral",
+  "muscles": [
+   {
+    "name": "Glúteos",
+    "share": 1.0
+   },
+   {
+    "name": "Isquiosurales",
+    "share": 0.8
+   },
+   {
+    "name": "Core",
+    "share": 0.4
+   },
+   {
+    "name": "Abductores",
+    "share": 0.3
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "half",
+    "label": "La cadera se queda demasiado baja",
+    "region": "hips"
+   },
+   {
+    "id": "arch",
+    "label": "La zona lumbar se arquea",
+    "region": "back"
+   },
+   {
+    "id": "tempo",
+    "label": "Se hacen las repeticiones con prisa",
+    "region": "torso"
+   }
+  ],
+  "frames": 96,
+  "fps": 30,
+  "set": "d_hinge",
+  "nameEn": "Single Leg Glute Bridge"
+ },
+ {
+  "id": "dumbbell-pullover",
+  "name": "Pull over con mancuerna",
+  "muscles": [
+   {
+    "name": "Dorsales",
+    "share": 1.0
+   },
+   {
+    "name": "Pectoral",
+    "share": 0.8
+   },
+   {
+    "name": "Tríceps",
+    "share": 0.4
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "arch",
+    "label": "Las costillas se abren y la espalda se arquea",
+    "region": "back"
+   },
+   {
+    "id": "half",
+    "label": "Solo se hace la mitad del recorrido",
+    "region": "shoulders"
+   },
+   {
+    "id": "tempo",
+    "label": "Se hacen las repeticiones con prisa",
+    "region": "torso"
+   }
+  ],
+  "frames": 114,
+  "fps": 30,
+  "set": "f_bench",
+  "nameEn": "Dumbbell Pullover"
+ },
+ {
+  "id": "cable-pull-through",
+  "name": "Pull through en polea",
+  "muscles": [
+   {
+    "name": "Glúteos",
+    "share": 1.0
+   },
+   {
+    "name": "Isquiosurales",
+    "share": 0.9
+   },
+   {
+    "name": "Zona lumbar",
+    "share": 0.5
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "back",
+    "label": "La espalda se redondea",
+    "region": "back"
+   },
+   {
+    "id": "squat",
+    "label": "Se hace sentadilla en vez de bisagra de cadera",
+    "region": "knees"
+   },
+   {
+    "id": "over",
+    "label": "Se inclina hacia atrás arriba",
+    "region": "back"
+   }
+  ],
+  "frames": 108,
+  "fps": 30,
+  "set": "d_hinge",
+  "nameEn": "Cable Pull Through"
+ },
+ {
+  "id": "dumbbell-rear-delt-fly",
+  "name": "Pájaros con mancuernas",
+  "muscles": [
+   {
+    "name": "Deltoides posterior",
+    "share": 1.0
+   },
+   {
+    "name": "Espalda alta",
+    "share": 0.7
+   },
+   {
+    "name": "Trapecio",
+    "share": 0.4
+   },
+   {
+    "name": "Deltoides lateral",
+    "share": 0.4
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "bent",
+    "label": "Los codos se doblan y se convierte en un remo",
+    "region": "elbows"
+   },
+   {
+    "id": "swing",
+    "label": "El pecho se columpia hacia arriba",
+    "region": "back"
+   },
+   {
+    "id": "shrug",
+    "label": "Los hombros suben hacia las orejas",
+    "region": "shoulders"
+   }
+  ],
+  "frames": 96,
+  "fps": 30,
+  "set": "i_raise",
+  "nameEn": "Dumbbell Rear Delt Fly"
+ },
+ {
+  "id": "meadows-row",
+  "name": "Remo Meadows",
+  "muscles": [
+   {
+    "name": "Espalda alta",
+    "share": 1.0
+   },
+   {
+    "name": "Deltoides posterior",
+    "share": 0.8
+   },
+   {
+    "name": "Dorsales",
+    "share": 0.8
+   },
+   {
+    "name": "Trapecio",
+    "share": 0.6
+   },
+   {
+    "name": "Bíceps",
+    "share": 0.5
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "back",
+    "label": "La espalda se redondea",
+    "region": "back"
+   },
+   {
+    "id": "swing",
+    "label": "El cuerpo sube de golpe",
+    "region": "back"
+   },
+   {
+    "id": "half",
+    "label": "Los codos se paran demasiado pronto",
+    "region": "elbows"
+   }
+  ],
+  "frames": 96,
+  "fps": 30,
+  "set": "k_rows",
+  "nameEn": "Meadows Row"
+ },
+ {
+  "id": "barbell-upright-row",
+  "name": "Remo al mentón con barra",
+  "muscles": [
+   {
+    "name": "Deltoides lateral",
+    "share": 1.0
+   },
+   {
+    "name": "Trapecio",
+    "share": 0.9
+   },
+   {
+    "name": "Deltoides anterior",
+    "share": 0.5
+   },
+   {
+    "name": "Bíceps",
+    "share": 0.3
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "high",
+    "label": "Los codos suben demasiado",
+    "region": "elbows"
+   },
+   {
+    "id": "swing",
+    "label": "Se balancea el cuerpo para ayudarse",
+    "region": "back"
+   },
+   {
+    "id": "shrug",
+    "label": "Los hombros suben hacia las orejas",
+    "region": "shoulders"
+   }
+  ],
+  "frames": 96,
+  "fps": 30,
+  "set": "i_raise",
+  "nameEn": "Barbell Upright Row"
+ },
+ {
+  "id": "barbell-bent-over-row",
+  "name": "Remo con barra",
+  "muscles": [
+   {
+    "name": "Espalda alta",
+    "share": 1.0
+   },
+   {
+    "name": "Dorsales",
+    "share": 0.9
+   },
+   {
+    "name": "Deltoides posterior",
+    "share": 0.6
+   },
+   {
+    "name": "Bíceps",
+    "share": 0.6
+   },
+   {
+    "name": "Trapecio",
+    "share": 0.5
+   },
+   {
+    "name": "Zona lumbar",
+    "share": 0.4
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "back",
+    "label": "La espalda se redondea",
+    "region": "back"
+   },
+   {
+    "id": "swing",
+    "label": "El cuerpo sube de golpe",
+    "region": "back"
+   },
+   {
+    "id": "half",
+    "label": "Los codos se paran demasiado pronto",
+    "region": "elbows"
+   }
+  ],
+  "frames": 96,
+  "fps": 30,
+  "set": "k_rows",
+  "nameEn": "Barbell Bent Over Row"
+ },
+ {
+  "id": "band-row",
+  "name": "Remo con goma",
+  "muscles": [
+   {
+    "name": "Espalda alta",
+    "share": 1.0
+   },
+   {
+    "name": "Dorsales",
+    "share": 0.9
+   },
+   {
+    "name": "Deltoides posterior",
+    "share": 0.6
+   },
+   {
+    "name": "Bíceps",
+    "share": 0.6
+   },
+   {
+    "name": "Trapecio",
+    "share": 0.5
+   },
+   {
+    "name": "Zona lumbar",
+    "share": 0.4
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "back",
+    "label": "La espalda se redondea",
+    "region": "back"
+   },
+   {
+    "id": "swing",
+    "label": "El cuerpo sube de golpe",
+    "region": "back"
+   },
+   {
+    "id": "half",
+    "label": "Los codos se paran demasiado pronto",
+    "region": "elbows"
+   }
+  ],
+  "frames": 96,
+  "fps": 30,
+  "set": "k_rows",
+  "nameEn": "Band Row"
+ },
+ {
+  "id": "dumbbell-row-bilateral",
+  "name": "Remo con mancuernas (bilateral)",
+  "muscles": [
+   {
+    "name": "Espalda alta",
+    "share": 1.0
+   },
+   {
+    "name": "Dorsales",
+    "share": 0.9
+   },
+   {
+    "name": "Deltoides posterior",
+    "share": 0.6
+   },
+   {
+    "name": "Bíceps",
+    "share": 0.6
+   },
+   {
+    "name": "Trapecio",
+    "share": 0.5
+   },
+   {
+    "name": "Zona lumbar",
+    "share": 0.4
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "back",
+    "label": "La espalda se redondea",
+    "region": "back"
+   },
+   {
+    "id": "swing",
+    "label": "El cuerpo sube de golpe",
+    "region": "back"
+   },
+   {
+    "id": "half",
+    "label": "Los codos se paran demasiado pronto",
+    "region": "elbows"
+   }
+  ],
+  "frames": 96,
+  "fps": 30,
+  "set": "k_rows",
+  "nameEn": "Dumbbell Row Bilateral"
+ },
+ {
+  "id": "chest-supported-dumbbell-row",
+  "name": "Remo con mancuernas con pecho apoyado",
+  "muscles": [
+   {
+    "name": "Espalda alta",
+    "share": 1.0
+   },
+   {
+    "name": "Dorsales",
+    "share": 0.9
+   },
+   {
+    "name": "Deltoides posterior",
+    "share": 0.6
+   },
+   {
+    "name": "Bíceps",
+    "share": 0.6
+   },
+   {
+    "name": "Trapecio",
+    "share": 0.5
+   },
+   {
+    "name": "Zona lumbar",
+    "share": 0.4
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "half",
+    "label": "Los codos se paran demasiado pronto",
+    "region": "elbows"
+   },
+   {
+    "id": "neck",
+    "label": "La cabeza se echa hacia atrás",
+    "region": "neck"
+   },
+   {
+    "id": "shrug",
+    "label": "Los hombros suben hacia las orejas",
+    "region": "shoulders"
+   }
+  ],
+  "frames": 96,
+  "fps": 30,
+  "set": "k_rows",
+  "nameEn": "Chest-Supported Dumbbell Row"
+ },
+ {
+  "id": "suspension-row",
+  "name": "Remo en TRX",
+  "muscles": [
+   {
+    "name": "Espalda alta",
+    "share": 1.0
+   },
+   {
+    "name": "Dorsales",
+    "share": 0.9
+   },
+   {
+    "name": "Deltoides posterior",
+    "share": 0.6
+   },
+   {
+    "name": "Bíceps",
+    "share": 0.6
+   },
+   {
+    "name": "Core",
+    "share": 0.4
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "sag",
+    "label": "La cadera se hunde",
+    "region": "hips"
+   },
+   {
+    "id": "half",
+    "label": "Los codos se paran demasiado pronto",
+    "region": "elbows"
+   },
+   {
+    "id": "shrug",
+    "label": "Los hombros suben hacia las orejas",
+    "region": "shoulders"
+   }
+  ],
+  "frames": 96,
+  "fps": 30,
+  "set": "p_straps",
+  "nameEn": "Suspension Row"
+ },
+ {
+  "id": "kettlebell-gorilla-row",
+  "name": "Remo gorila con kettlebell",
+  "muscles": [
+   {
+    "name": "Espalda alta",
+    "share": 1.0
+   },
+   {
+    "name": "Dorsales",
+    "share": 0.9
+   },
+   {
+    "name": "Deltoides posterior",
+    "share": 0.6
+   },
+   {
+    "name": "Bíceps",
+    "share": 0.6
+   },
+   {
+    "name": "Trapecio",
+    "share": 0.5
+   },
+   {
+    "name": "Zona lumbar",
+    "share": 0.4
+   },
+   {
+    "name": "Core",
+    "share": 0.4
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "back",
+    "label": "La espalda se redondea",
+    "region": "back"
+   },
+   {
+    "id": "swing",
+    "label": "El cuerpo sube de golpe",
+    "region": "back"
+   },
+   {
+    "id": "half",
+    "label": "Los codos se paran demasiado pronto",
+    "region": "elbows"
+   }
+  ],
+  "frames": 138,
+  "fps": 30,
+  "set": "k_rows",
+  "nameEn": "Kettlebell Gorilla Row"
+ },
+ {
+  "id": "inverted-row",
+  "name": "Remo invertido",
+  "muscles": [
+   {
+    "name": "Espalda alta",
+    "share": 1.0
+   },
+   {
+    "name": "Dorsales",
+    "share": 0.8
+   },
+   {
+    "name": "Deltoides posterior",
+    "share": 0.7
+   },
+   {
+    "name": "Bíceps",
+    "share": 0.6
+   },
+   {
+    "name": "Core",
+    "share": 0.4
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "sag",
+    "label": "La cadera se hunde",
+    "region": "hips"
+   },
+   {
+    "id": "half",
+    "label": "El pecho queda lejos de la barra",
+    "region": "chest"
+   },
+   {
+    "id": "neck",
+    "label": "La cabeza cae hacia delante",
+    "region": "neck"
+   }
+  ],
+  "frames": 96,
+  "fps": 30,
+  "set": "k_rows",
+  "nameEn": "Inverted Row"
+ },
+ {
+  "id": "machine-seated-cable-row",
+  "name": "Remo sentado en polea baja",
+  "muscles": [
+   {
+    "name": "Espalda alta",
+    "share": 1.0
+   },
+   {
+    "name": "Dorsales",
+    "share": 0.9
+   },
+   {
+    "name": "Deltoides posterior",
+    "share": 0.6
+   },
+   {
+    "name": "Bíceps",
+    "share": 0.6
+   },
+   {
+    "name": "Trapecio",
+    "share": 0.5
+   },
+   {
+    "name": "Zona lumbar",
+    "share": 0.4
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "swing",
+    "label": "Se inclina mucho hacia atrás",
+    "region": "back"
+   },
+   {
+    "id": "slouch",
+    "label": "La espalda alta se encorva",
+    "region": "back"
+   },
+   {
+    "id": "shrug",
+    "label": "Los hombros suben hacia las orejas",
+    "region": "shoulders"
+   }
+  ],
+  "frames": 96,
+  "fps": 30,
+  "set": "k_rows",
+  "nameEn": "Machine Seated Cable Row"
+ },
+ {
+  "id": "wide-grip-seated-cable-row",
+  "name": "Remo sentado en polea baja con agarre ancho",
+  "muscles": [
+   {
+    "name": "Espalda alta",
+    "share": 1.0
+   },
+   {
+    "name": "Deltoides posterior",
+    "share": 0.8
+   },
+   {
+    "name": "Dorsales",
+    "share": 0.8
+   },
+   {
+    "name": "Bíceps",
+    "share": 0.5
+   },
+   {
+    "name": "Trapecio",
+    "share": 0.5
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "swing",
+    "label": "Se inclina mucho hacia atrás",
+    "region": "back"
+   },
+   {
+    "id": "slouch",
+    "label": "La espalda alta se encorva",
+    "region": "back"
+   },
+   {
+    "id": "shrug",
+    "label": "Los hombros suben hacia las orejas",
+    "region": "shoulders"
+   }
+  ],
+  "frames": 96,
+  "fps": 30,
+  "set": "k_rows",
+  "nameEn": "Wide-Grip Seated Cable Row"
+ },
+ {
+  "id": "cable-seated-single-arm-row",
+  "name": "Remo unilateral sentado en polea",
+  "muscles": [
+   {
+    "name": "Espalda alta",
+    "share": 1.0
+   },
+   {
+    "name": "Dorsales",
+    "share": 0.9
+   },
+   {
+    "name": "Deltoides posterior",
+    "share": 0.6
+   },
+   {
+    "name": "Bíceps",
+    "share": 0.6
+   },
+   {
+    "name": "Trapecio",
+    "share": 0.5
+   },
+   {
+    "name": "Zona lumbar",
+    "share": 0.4
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "swing",
+    "label": "Se inclina mucho hacia atrás",
+    "region": "back"
+   },
+   {
+    "id": "slouch",
+    "label": "La espalda alta se encorva",
+    "region": "back"
+   },
+   {
+    "id": "shrug",
+    "label": "Los hombros suben hacia las orejas",
+    "region": "shoulders"
+   }
+  ],
+  "frames": 96,
+  "fps": 30,
+  "set": "k_rows",
+  "nameEn": "Cable Seated Single Arm Row"
+ },
+ {
+  "id": "kettlebell-renegade-rows",
+  "name": "Renegade row con kettlebell",
+  "muscles": [
+   {
+    "name": "Espalda alta",
+    "share": 1.0
+   },
+   {
+    "name": "Dorsales",
+    "share": 0.9
+   },
+   {
+    "name": "Core",
+    "share": 0.9
+   },
+   {
+    "name": "Tríceps",
+    "share": 0.4
+   },
+   {
+    "name": "Bíceps",
+    "share": 0.5
+   },
+   {
+    "name": "Deltoides posterior",
+    "share": 0.5
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "sag",
+    "label": "La cadera se hunde",
+    "region": "hips"
+   },
+   {
+    "id": "twist",
+    "label": "La cadera gira con el remo",
+    "region": "hips"
+   },
+   {
+    "id": "half",
+    "label": "Los codos se paran demasiado pronto",
+    "region": "elbows"
+   }
+  ],
+  "frames": 150,
+  "fps": 30,
+  "set": "k_rows",
+  "nameEn": "Kettlebell Renegade Rows"
+ },
+ {
+  "id": "seated-shoulder-rolls-scapular-retraction",
+  "name": "Retracción escapular sentado con círculos de hombros",
+  "muscles": [
+   {
+    "name": "Trapecio",
+    "share": 1.0
+   },
+   {
+    "name": "Espalda alta",
+    "share": 0.9
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "slouch",
+    "label": "La espalda alta se encorva",
+    "region": "back"
+   },
+   {
+    "id": "half",
+    "label": "El movimiento es demasiado corto",
+    "region": "shoulders"
+   },
+   {
+    "id": "tempo",
+    "label": "Se hacen las repeticiones con prisa",
+    "region": "torso"
+   }
+  ],
+  "frames": 84,
+  "fps": 30,
+  "set": "q_mobility",
+  "nameEn": "Seated Shoulder Rolls Scapular Retraction"
+ },
+ {
+  "id": "band-external-rotation",
+  "name": "Rotación externa de hombro con goma",
+  "muscles": [
+   {
+    "name": "Deltoides posterior",
+    "share": 1.0
+   },
+   {
+    "name": "Espalda alta",
+    "share": 0.5
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "away",
+    "label": "El codo se separa del cuerpo",
+    "region": "elbows"
+   },
+   {
+    "id": "half",
+    "label": "Solo se hace la mitad del recorrido",
+    "region": "arms"
+   },
+   {
+    "id": "tempo",
+    "label": "Se hacen las repeticiones con prisa",
+    "region": "torso"
+   }
+  ],
+  "frames": 90,
+  "fps": 30,
+  "set": "i_raise",
+  "nameEn": "Band External Rotation"
+ },
+ {
+  "id": "quadruped-thoracic-rotation",
+  "name": "Rotación torácica en cuadrupedia",
+  "muscles": [
+   {
+    "name": "Oblicuos",
+    "share": 1.0
+   },
+   {
+    "name": "Espalda alta",
+    "share": 0.8
+   },
+   {
+    "name": "Deltoides posterior",
+    "share": 0.4
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "slouch",
+    "label": "La espalda alta se encorva",
+    "region": "back"
+   },
+   {
+    "id": "half",
+    "label": "No se llega lo suficientemente lejos",
+    "region": "torso"
+   },
+   {
+    "id": "tempo",
+    "label": "Se hacen las repeticiones con prisa",
+    "region": "torso"
+   }
+  ],
+  "frames": 150,
+  "fps": 30,
+  "set": "q_mobility",
+  "nameEn": "Quadruped Thoracic Rotation"
+ },
+ {
+  "id": "box-jump",
+  "name": "Salto al cajón",
+  "muscles": [
+   {
+    "name": "Cuádriceps",
+    "share": 1.0
+   },
+   {
+    "name": "Glúteos",
+    "share": 0.9
+   },
+   {
+    "name": "Gemelos",
+    "share": 0.8
+   },
+   {
+    "name": "Isquiosurales",
+    "share": 0.5
+   },
+   {
+    "name": "Core",
+    "share": 0.3
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "knees",
+    "label": "Las rodillas se meten hacia dentro",
+    "region": "knees"
+   },
+   {
+    "id": "stiff",
+    "label": "Se aterriza con las piernas rígidas",
+    "region": "knees"
+   },
+   {
+    "id": "lean",
+    "label": "El pecho se cae hacia delante",
+    "region": "torso"
+   }
+  ],
+  "frames": 132,
+  "fps": 30,
+  "set": "n_power",
+  "nameEn": "Box Jump"
+ },
+ {
+  "id": "broad-jump",
+  "name": "Salto horizontal",
+  "muscles": [
+   {
+    "name": "Cuádriceps",
+    "share": 1.0
+   },
+   {
+    "name": "Glúteos",
+    "share": 0.9
+   },
+   {
+    "name": "Gemelos",
+    "share": 0.8
+   },
+   {
+    "name": "Isquiosurales",
+    "share": 0.5
+   },
+   {
+    "name": "Core",
+    "share": 0.3
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "knees",
+    "label": "Las rodillas se meten hacia dentro",
+    "region": "knees"
+   },
+   {
+    "id": "stiff",
+    "label": "Se aterriza con las piernas rígidas",
+    "region": "knees"
+   },
+   {
+    "id": "lean",
+    "label": "El pecho se cae hacia delante",
+    "region": "torso"
+   }
+  ],
+  "frames": 138,
+  "fps": 30,
+  "set": "n_power",
+  "nameEn": "Broad Jump"
+ },
+ {
+  "id": "skater-bound",
+  "name": "Salto lateral tipo patinador (skater bound)",
+  "muscles": [
+   {
+    "name": "Glúteos",
+    "share": 1.0
+   },
+   {
+    "name": "Abductores",
+    "share": 0.9
+   },
+   {
+    "name": "Cuádriceps",
+    "share": 0.8
+   },
+   {
+    "name": "Aductores",
+    "share": 0.6
+   },
+   {
+    "name": "Gemelos",
+    "share": 0.6
+   },
+   {
+    "name": "Isquiosurales",
+    "share": 0.4
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "knees",
+    "label": "Las rodillas se meten hacia dentro",
+    "region": "knees"
+   },
+   {
+    "id": "stiff",
+    "label": "Se aterriza con las piernas rígidas",
+    "region": "knees"
+   },
+   {
+    "id": "lean",
+    "label": "El pecho se cae hacia delante",
+    "region": "torso"
+   }
+  ],
+  "frames": 60,
+  "fps": 30,
+  "set": "n_power",
+  "nameEn": "Skater Bound"
+ },
+ {
+  "id": "vertical-jump",
+  "name": "Salto vertical",
+  "muscles": [
+   {
+    "name": "Cuádriceps",
+    "share": 1.0
+   },
+   {
+    "name": "Glúteos",
+    "share": 0.9
+   },
+   {
+    "name": "Gemelos",
+    "share": 0.8
+   },
+   {
+    "name": "Isquiosurales",
+    "share": 0.5
+   },
+   {
+    "name": "Core",
+    "share": 0.3
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "knees",
+    "label": "Las rodillas se meten hacia dentro",
+    "region": "knees"
+   },
+   {
+    "id": "stiff",
+    "label": "Se aterriza con las piernas rígidas",
+    "region": "knees"
+   },
+   {
+    "id": "lean",
+    "label": "El pecho se cae hacia delante",
+    "region": "torso"
+   }
+  ],
+  "frames": 87,
+  "fps": 30,
+  "set": "n_power",
+  "nameEn": "Vertical Jump"
+ },
+ {
+  "id": "seal-row",
+  "name": "Seal row",
+  "muscles": [
+   {
+    "name": "Espalda alta",
+    "share": 1.0
+   },
+   {
+    "name": "Dorsales",
+    "share": 0.8
+   },
+   {
+    "name": "Deltoides posterior",
+    "share": 0.7
+   },
+   {
+    "name": "Trapecio",
+    "share": 0.5
+   },
+   {
+    "name": "Bíceps",
+    "share": 0.5
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "half",
+    "label": "Los codos se paran demasiado pronto",
+    "region": "elbows"
+   },
+   {
+    "id": "neck",
+    "label": "La cabeza se echa hacia atrás",
+    "region": "neck"
+   },
+   {
+    "id": "shrug",
+    "label": "Los hombros suben hacia las orejas",
+    "region": "shoulders"
+   }
+  ],
+  "frames": 96,
+  "fps": 30,
+  "set": "k_rows",
+  "nameEn": "Seal Row"
+ },
+ {
+  "id": "pistol-squat",
+  "name": "Sentadilla a una pierna (pistol)",
+  "muscles": [
+   {
+    "name": "Cuádriceps",
+    "share": 1.0
+   },
+   {
+    "name": "Glúteos",
+    "share": 0.9
+   },
+   {
+    "name": "Aductores",
+    "share": 0.4
+   },
+   {
+    "name": "Flexores de cadera",
+    "share": 0.4
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "knees",
+    "label": "La rodilla se mete hacia dentro",
+    "region": "knees"
+   },
+   {
+    "id": "back",
+    "label": "La espalda se redondea",
+    "region": "back"
+   },
+   {
+    "id": "half",
+    "label": "No se baja lo suficiente",
+    "region": "hips"
+   }
+  ],
+  "frames": 132,
+  "fps": 30,
+  "set": "b_lunge",
+  "nameEn": "Pistol Squat"
+ },
+ {
+  "id": "bulgarian-split-squat",
+  "name": "Sentadilla búlgara",
+  "muscles": [
+   {
+    "name": "Cuádriceps",
+    "share": 1.0
+   },
+   {
+    "name": "Glúteos",
+    "share": 0.9
+   },
+   {
+    "name": "Isquiosurales",
+    "share": 0.45
+   },
+   {
+    "name": "Aductores",
+    "share": 0.4
+   },
+   {
+    "name": "Gemelos",
+    "share": 0.3
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "knees",
+    "label": "Las rodillas se meten hacia dentro",
+    "region": "knees"
+   },
+   {
+    "id": "lean",
+    "label": "El torso se inclina sobre la pierna delantera",
+    "region": "torso"
+   },
+   {
+    "id": "half",
+    "label": "La rodilla de atrás queda demasiado alta",
+    "region": "knees"
+   }
+  ],
+  "frames": 114,
+  "fps": 30,
+  "set": "b_lunge",
+  "nameEn": "Bulgarian Split Squat"
+ },
+ {
+  "id": "cossack-squat",
+  "name": "Sentadilla cosaca",
+  "muscles": [
+   {
+    "name": "Aductores",
+    "share": 1.0
+   },
+   {
+    "name": "Cuádriceps",
+    "share": 0.9
+   },
+   {
+    "name": "Glúteos",
+    "share": 0.85
+   },
+   {
+    "name": "Isquiosurales",
+    "share": 0.35
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "knees",
+    "label": "Las rodillas se meten hacia dentro",
+    "region": "knees"
+   },
+   {
+    "id": "back",
+    "label": "La espalda se redondea",
+    "region": "back"
+   },
+   {
+    "id": "half",
+    "label": "No se baja lo suficiente",
+    "region": "hips"
+   }
+  ],
+  "frames": 192,
+  "fps": 30,
+  "set": "b_lunge",
+  "nameEn": "Cossack Squat"
+ },
+ {
+  "id": "dumbbell-cossack-squat",
+  "name": "Sentadilla cosaca con mancuerna",
+  "muscles": [
+   {
+    "name": "Aductores",
+    "share": 1.0
+   },
+   {
+    "name": "Cuádriceps",
+    "share": 0.9
+   },
+   {
+    "name": "Glúteos",
+    "share": 0.85
+   },
+   {
+    "name": "Isquiosurales",
+    "share": 0.35
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "knees",
+    "label": "Las rodillas se meten hacia dentro",
+    "region": "knees"
+   },
+   {
+    "id": "back",
+    "label": "La espalda se redondea",
+    "region": "back"
+   },
+   {
+    "id": "half",
+    "label": "No se baja lo suficiente",
+    "region": "hips"
+   }
+  ],
+  "frames": 192,
+  "fps": 30,
+  "set": "b_lunge",
+  "nameEn": "Dumbbell Cossack Squat"
+ },
+ {
+  "id": "front-squat",
+  "name": "Sentadilla frontal con barra",
+  "muscles": [
+   {
+    "name": "Cuádriceps",
+    "share": 1.0
+   },
+   {
+    "name": "Glúteos",
+    "share": 0.8
+   },
+   {
+    "name": "Aductores",
+    "share": 0.4
+   },
+   {
+    "name": "Core",
+    "share": 0.4
+   },
+   {
+    "name": "Espalda alta",
+    "share": 0.35
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "knees",
+    "label": "Las rodillas se meten hacia dentro",
+    "region": "knees"
+   },
+   {
+    "id": "lean",
+    "label": "El pecho se cae hacia delante",
+    "region": "torso"
+   },
+   {
+    "id": "half",
+    "label": "La sentadilla es demasiado corta",
+    "region": "hips"
+   }
+  ],
+  "frames": 120,
+  "fps": 30,
+  "set": "a_squat",
+  "nameEn": "Front Squat"
+ },
+ {
+  "id": "dumbbell-front-squat",
+  "name": "Sentadilla frontal con mancuernas",
+  "muscles": [
+   {
+    "name": "Cuádriceps",
+    "share": 1.0
+   },
+   {
+    "name": "Glúteos",
+    "share": 0.8
+   },
+   {
+    "name": "Aductores",
+    "share": 0.4
+   },
+   {
+    "name": "Core",
+    "share": 0.4
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "knees",
+    "label": "Las rodillas se meten hacia dentro",
+    "region": "knees"
+   },
+   {
+    "id": "lean",
+    "label": "El pecho se cae hacia delante",
+    "region": "torso"
+   },
+   {
+    "id": "half",
+    "label": "La sentadilla es demasiado corta",
+    "region": "hips"
+   }
+  ],
+  "frames": 120,
+  "fps": 30,
+  "set": "a_squat",
+  "nameEn": "Dumbbell Front Squat"
+ },
+ {
+  "id": "dumbbell-goblet-squat",
+  "name": "Sentadilla goblet con mancuerna",
+  "muscles": [
+   {
+    "name": "Cuádriceps",
+    "share": 1.0
+   },
+   {
+    "name": "Glúteos",
+    "share": 0.85
+   },
+   {
+    "name": "Aductores",
+    "share": 0.5
+   },
+   {
+    "name": "Core",
+    "share": 0.35
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "knees",
+    "label": "Las rodillas se meten hacia dentro",
+    "region": "knees"
+   },
+   {
+    "id": "heels",
+    "label": "Los talones se despegan del suelo",
+    "region": "feet"
+   },
+   {
+    "id": "back",
+    "label": "La espalda se redondea",
+    "region": "back"
+   }
+  ],
+  "frames": 120,
+  "fps": 30,
+  "set": "a_squat",
+  "nameEn": "Dumbbell Goblet Squat"
+ },
+ {
+  "id": "machine-hack-squat",
+  "name": "Sentadilla hack en máquina",
+  "muscles": [
+   {
+    "name": "Cuádriceps",
+    "share": 1.0
+   },
+   {
+    "name": "Glúteos",
+    "share": 0.75
+   },
+   {
+    "name": "Aductores",
+    "share": 0.35
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "knees",
+    "label": "Las rodillas se meten hacia dentro",
+    "region": "knees"
+   },
+   {
+    "id": "half",
+    "label": "No se baja lo suficiente",
+    "region": "hips"
+   },
+   {
+    "id": "tempo",
+    "label": "Se hacen las repeticiones con prisa",
+    "region": "torso"
+   }
+  ],
+  "frames": 120,
+  "fps": 30,
+  "set": "c_legs",
+  "nameEn": "Machine Hack Squat"
+ },
+ {
+  "id": "sissy-squat",
+  "name": "Sentadilla sissy",
+  "muscles": [
+   {
+    "name": "Cuádriceps",
+    "share": 1.0
+   },
+   {
+    "name": "Flexores de cadera",
+    "share": 0.4
+   },
+   {
+    "name": "Core",
+    "share": 0.35
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "knees",
+    "label": "Las rodillas se meten hacia dentro",
+    "region": "knees"
+   },
+   {
+    "id": "half",
+    "label": "No se baja lo suficiente",
+    "region": "hips"
+   },
+   {
+    "id": "tempo",
+    "label": "Se hacen las repeticiones con prisa",
+    "region": "torso"
+   }
+  ],
+  "frames": 114,
+  "fps": 30,
+  "set": "c_legs",
+  "nameEn": "Sissy Squat"
+ },
+ {
+  "id": "barbell-split-squat",
+  "name": "Sentadilla split con barra",
+  "muscles": [
+   {
+    "name": "Cuádriceps",
+    "share": 1.0
+   },
+   {
+    "name": "Glúteos",
+    "share": 0.9
+   },
+   {
+    "name": "Isquiosurales",
+    "share": 0.45
+   },
+   {
+    "name": "Aductores",
+    "share": 0.4
+   },
+   {
+    "name": "Gemelos",
+    "share": 0.3
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "knees",
+    "label": "Las rodillas se meten hacia dentro",
+    "region": "knees"
+   },
+   {
+    "id": "lean",
+    "label": "El torso se inclina sobre la pierna delantera",
+    "region": "torso"
+   },
+   {
+    "id": "half",
+    "label": "La rodilla de atrás queda demasiado alta",
+    "region": "knees"
+   }
+  ],
+  "frames": 114,
+  "fps": 30,
+  "set": "b_lunge",
+  "nameEn": "Barbell Split Squat"
+ },
+ {
+  "id": "front-foot-elevated-split-squat",
+  "name": "Sentadilla split con pie delantero elevado",
+  "muscles": [
+   {
+    "name": "Cuádriceps",
+    "share": 1.0
+   },
+   {
+    "name": "Glúteos",
+    "share": 0.9
+   },
+   {
+    "name": "Isquiosurales",
+    "share": 0.45
+   },
+   {
+    "name": "Aductores",
+    "share": 0.4
+   },
+   {
+    "name": "Gemelos",
+    "share": 0.3
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "knees",
+    "label": "Las rodillas se meten hacia dentro",
+    "region": "knees"
+   },
+   {
+    "id": "lean",
+    "label": "El torso se inclina sobre la pierna delantera",
+    "region": "torso"
+   },
+   {
+    "id": "half",
+    "label": "La rodilla de atrás queda demasiado alta",
+    "region": "knees"
+   }
+  ],
+  "frames": 114,
+  "fps": 30,
+  "set": "b_lunge",
+  "nameEn": "Front-Foot-Elevated Split Squat"
+ },
+ {
+  "id": "dumbbell-goblet-split-squat",
+  "name": "Sentadilla split goblet con mancuerna",
+  "muscles": [
+   {
+    "name": "Cuádriceps",
+    "share": 1.0
+   },
+   {
+    "name": "Glúteos",
+    "share": 0.9
+   },
+   {
+    "name": "Isquiosurales",
+    "share": 0.45
+   },
+   {
+    "name": "Aductores",
+    "share": 0.4
+   },
+   {
+    "name": "Gemelos",
+    "share": 0.3
+   },
+   {
+    "name": "Core",
+    "share": 0.3
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "knees",
+    "label": "Las rodillas se meten hacia dentro",
+    "region": "knees"
+   },
+   {
+    "id": "lean",
+    "label": "El torso se inclina sobre la pierna delantera",
+    "region": "torso"
+   },
+   {
+    "id": "half",
+    "label": "La rodilla de atrás queda demasiado alta",
+    "region": "knees"
+   }
+  ],
+  "frames": 114,
+  "fps": 30,
+  "set": "b_lunge",
+  "nameEn": "Dumbbell Goblet Split Squat"
+ },
+ {
+  "id": "barbell-squat",
+  "name": "Sentadilla trasera con barra",
+  "muscles": [
+   {
+    "name": "Cuádriceps",
+    "share": 1.0
+   },
+   {
+    "name": "Glúteos",
+    "share": 0.9
+   },
+   {
+    "name": "Aductores",
+    "share": 0.5
+   },
+   {
+    "name": "Zona lumbar",
+    "share": 0.4
+   },
+   {
+    "name": "Isquiosurales",
+    "share": 0.35
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "knees",
+    "label": "Las rodillas se meten hacia dentro",
+    "region": "knees"
+   },
+   {
+    "id": "lean",
+    "label": "El pecho se cae hacia delante",
+    "region": "torso"
+   },
+   {
+    "id": "half",
+    "label": "La sentadilla es demasiado corta",
+    "region": "hips"
+   }
+  ],
+  "frames": 120,
+  "fps": 30,
+  "set": "a_squat",
+  "nameEn": "Barbell Squat"
+ },
+ {
+  "id": "single-leg-barbell-squat-low-box",
+  "name": "Sentadilla unilateral a cajón bajo con barra",
+  "muscles": [
+   {
+    "name": "Cuádriceps",
+    "share": 1.0
+   },
+   {
+    "name": "Glúteos",
+    "share": 0.9
+   },
+   {
+    "name": "Aductores",
+    "share": 0.4
+   },
+   {
+    "name": "Isquiosurales",
+    "share": 0.4
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "knees",
+    "label": "La rodilla se mete hacia dentro",
+    "region": "knees"
+   },
+   {
+    "id": "back",
+    "label": "La espalda se redondea",
+    "region": "back"
+   },
+   {
+    "id": "half",
+    "label": "No se baja lo suficiente",
+    "region": "hips"
+   }
+  ],
+  "frames": 126,
+  "fps": 30,
+  "set": "b_lunge",
+  "nameEn": "Single-Leg Barbell Squat (Low Box)"
+ },
+ {
+  "id": "suspension-assisted-single-leg-squat",
+  "name": "Sentadilla unilateral asistida con TRX",
+  "muscles": [
+   {
+    "name": "Cuádriceps",
+    "share": 1.0
+   },
+   {
+    "name": "Glúteos",
+    "share": 0.9
+   },
+   {
+    "name": "Isquiosurales",
+    "share": 0.4
+   },
+   {
+    "name": "Abductores",
+    "share": 0.5
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "knees",
+    "label": "Las rodillas se meten hacia dentro",
+    "region": "knees"
+   },
+   {
+    "id": "lean",
+    "label": "Se cuelga de las correas",
+    "region": "torso"
+   },
+   {
+    "id": "back",
+    "label": "La espalda se redondea",
+    "region": "back"
+   }
+  ],
+  "frames": 102,
+  "fps": 30,
+  "set": "p_straps",
+  "nameEn": "Suspension Assisted Single Leg Squat"
+ },
+ {
+  "id": "single-leg-step-down",
+  "name": "Step down unilateral",
+  "muscles": [
+   {
+    "name": "Cuádriceps",
+    "share": 1.0
+   },
+   {
+    "name": "Glúteos",
+    "share": 0.8
+   },
+   {
+    "name": "Abductores",
+    "share": 0.5
+   },
+   {
+    "name": "Gemelos",
+    "share": 0.3
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "knees",
+    "label": "La rodilla se mete hacia dentro",
+    "region": "knees"
+   },
+   {
+    "id": "back",
+    "label": "La espalda se redondea",
+    "region": "back"
+   },
+   {
+    "id": "half",
+    "label": "No se baja lo suficiente",
+    "region": "hips"
+   }
+  ],
+  "frames": 120,
+  "fps": 30,
+  "set": "b_lunge",
+  "nameEn": "Single-Leg Step-Down"
+ },
+ {
+  "id": "dumbbell-step-up-high",
+  "name": "Subida a cajón alto con mancuernas",
+  "muscles": [
+   {
+    "name": "Cuádriceps",
+    "share": 1.0
+   },
+   {
+    "name": "Glúteos",
+    "share": 0.9
+   },
+   {
+    "name": "Isquiosurales",
+    "share": 0.45
+   },
+   {
+    "name": "Aductores",
+    "share": 0.4
+   },
+   {
+    "name": "Gemelos",
+    "share": 0.3
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "knees",
+    "label": "Las rodillas se meten hacia dentro",
+    "region": "knees"
+   },
+   {
+    "id": "lean",
+    "label": "Se inclina para impulsarse",
+    "region": "torso"
+   },
+   {
+    "id": "slouch",
+    "label": "La espalda alta se encorva",
+    "region": "back"
+   }
+  ],
+  "frames": 168,
+  "fps": 30,
+  "set": "b_lunge",
+  "nameEn": "Dumbbell Step-Up High"
+ },
+ {
+  "id": "barbell-step-up-knee-drive",
+  "name": "Subida a cajón con barra y elevación de rodilla",
+  "muscles": [
+   {
+    "name": "Cuádriceps",
+    "share": 1.0
+   },
+   {
+    "name": "Glúteos",
+    "share": 0.9
+   },
+   {
+    "name": "Isquiosurales",
+    "share": 0.45
+   },
+   {
+    "name": "Aductores",
+    "share": 0.4
+   },
+   {
+    "name": "Gemelos",
+    "share": 0.3
+   },
+   {
+    "name": "Flexores de cadera",
+    "share": 0.5
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "knees",
+    "label": "Las rodillas se meten hacia dentro",
+    "region": "knees"
+   },
+   {
+    "id": "lean",
+    "label": "Se inclina para impulsarse",
+    "region": "torso"
+   },
+   {
+    "id": "slouch",
+    "label": "La espalda alta se encorva",
+    "region": "back"
+   }
+  ],
+  "frames": 202,
+  "fps": 30,
+  "set": "b_lunge",
+  "nameEn": "Barbell Step Up Knee Drive"
+ },
+ {
+  "id": "bodyweight-step-up",
+  "name": "Subida a cajón con peso corporal",
+  "muscles": [
+   {
+    "name": "Cuádriceps",
+    "share": 1.0
+   },
+   {
+    "name": "Glúteos",
+    "share": 0.9
+   },
+   {
+    "name": "Isquiosurales",
+    "share": 0.45
+   },
+   {
+    "name": "Aductores",
+    "share": 0.4
+   },
+   {
+    "name": "Gemelos",
+    "share": 0.3
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "knees",
+    "label": "Las rodillas se meten hacia dentro",
+    "region": "knees"
+   },
+   {
+    "id": "lean",
+    "label": "Se inclina para impulsarse",
+    "region": "torso"
+   },
+   {
+    "id": "slouch",
+    "label": "La espalda alta se encorva",
+    "region": "back"
+   }
+  ],
+  "frames": 168,
+  "fps": 30,
+  "set": "b_lunge",
+  "nameEn": "Bodyweight Step-Up"
+ },
+ {
+  "id": "dumbbell-suitcase-carry",
+  "name": "Suitcase carry con mancuerna",
+  "muscles": [
+   {
+    "name": "Oblicuos",
+    "share": 1.0
+   },
+   {
+    "name": "Antebrazos",
+    "share": 0.9
+   },
+   {
+    "name": "Core",
+    "share": 0.8
+   },
+   {
+    "name": "Trapecio",
+    "share": 0.5
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "side",
+    "label": "El cuerpo se inclina hacia un lado",
+    "region": "torso"
+   },
+   {
+    "id": "slouch",
+    "label": "La espalda alta se encorva",
+    "region": "back"
+   },
+   {
+    "id": "shrug",
+    "label": "Los hombros suben hacia las orejas",
+    "region": "shoulders"
+   }
+  ],
+  "frames": 84,
+  "fps": 30,
+  "set": "d_hinge",
+  "nameEn": "Dumbbell Suitcase Carry"
+ },
+ {
+  "id": "supermans",
+  "name": "Superman",
+  "muscles": [
+   {
+    "name": "Zona lumbar",
+    "share": 1.0
+   },
+   {
+    "name": "Glúteos",
+    "share": 0.8
+   },
+   {
+    "name": "Espalda alta",
+    "share": 0.5
+   },
+   {
+    "name": "Isquiosurales",
+    "share": 0.4
+   },
+   {
+    "name": "Deltoides posterior",
+    "share": 0.4
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "over",
+    "label": "Se sube demasiado",
+    "region": "back"
+   },
+   {
+    "id": "neck",
+    "label": "La cabeza se echa hacia atrás",
+    "region": "neck"
+   },
+   {
+    "id": "tempo",
+    "label": "Se hacen las repeticiones con prisa",
+    "region": "torso"
+   }
+  ],
+  "frames": 114,
+  "fps": 30,
+  "set": "e_glutes",
+  "nameEn": "Supermans"
+ },
+ {
+  "id": "kettlebell-swing",
+  "name": "Swing con kettlebell",
+  "muscles": [
+   {
+    "name": "Glúteos",
+    "share": 1.0
+   },
+   {
+    "name": "Isquiosurales",
+    "share": 0.95
+   },
+   {
+    "name": "Zona lumbar",
+    "share": 0.6
+   },
+   {
+    "name": "Core",
+    "share": 0.5
+   },
+   {
+    "name": "Deltoides anterior",
+    "share": 0.4
+   },
+   {
+    "name": "Antebrazos",
+    "share": 0.4
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "back",
+    "label": "La espalda se redondea",
+    "region": "back"
+   },
+   {
+    "id": "squat",
+    "label": "Se hace sentadilla en vez de bisagra de cadera",
+    "region": "knees"
+   },
+   {
+    "id": "neck",
+    "label": "La cabeza se echa hacia atrás",
+    "region": "neck"
+   }
+  ],
+  "frames": 60,
+  "fps": 30,
+  "set": "d_hinge",
+  "nameEn": "Kettlebell Swing"
+ },
+ {
+  "id": "kettlebell-turkish-get-up",
+  "name": "Turkish get-up con kettlebell",
+  "muscles": [
+   {
+    "name": "Deltoides lateral",
+    "share": 1.0
+   },
+   {
+    "name": "Core",
+    "share": 0.9
+   },
+   {
+    "name": "Glúteos",
+    "share": 0.8
+   },
+   {
+    "name": "Cuádriceps",
+    "share": 0.7
+   },
+   {
+    "name": "Deltoides anterior",
+    "share": 0.7
+   },
+   {
+    "name": "Oblicuos",
+    "share": 0.7
+   },
+   {
+    "name": "Tríceps",
+    "share": 0.4
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "look",
+    "label": "La mirada se aparta del peso",
+    "region": "neck"
+   },
+   {
+    "id": "tempo",
+    "label": "Se hacen las repeticiones con prisa",
+    "region": "torso"
+   }
+  ],
+  "frames": 420,
+  "fps": 30,
+  "set": "n_power",
+  "nameEn": "Kettlebell Turkish Get-Up"
+ },
+ {
+  "id": "worlds-greatest-stretch",
+  "name": "World greatest stretch",
+  "muscles": [
+   {
+    "name": "Flexores de cadera",
+    "share": 1.0
+   },
+   {
+    "name": "Aductores",
+    "share": 0.8
+   },
+   {
+    "name": "Glúteos",
+    "share": 0.7
+   },
+   {
+    "name": "Core",
+    "share": 0.5
+   },
+   {
+    "name": "Oblicuos",
+    "share": 0.8
+   },
+   {
+    "name": "Espalda alta",
+    "share": 0.5
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "slouch",
+    "label": "La espalda alta se encorva",
+    "region": "back"
+   },
+   {
+    "id": "half",
+    "label": "No se llega lo suficientemente lejos",
+    "region": "torso"
+   },
+   {
+    "id": "tempo",
+    "label": "Se hacen las repeticiones con prisa",
+    "region": "torso"
+   }
+  ],
+  "frames": 240,
+  "fps": 30,
+  "set": "q_mobility",
+  "nameEn": "World’s Greatest Stretch"
+ },
+ {
+  "id": "forward-lunge",
+  "name": "Zancada adelante",
+  "muscles": [
+   {
+    "name": "Cuádriceps",
+    "share": 1.0
+   },
+   {
+    "name": "Glúteos",
+    "share": 0.9
+   },
+   {
+    "name": "Isquiosurales",
+    "share": 0.45
+   },
+   {
+    "name": "Aductores",
+    "share": 0.4
+   },
+   {
+    "name": "Gemelos",
+    "share": 0.3
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "knees",
+    "label": "Las rodillas se meten hacia dentro",
+    "region": "knees"
+   },
+   {
+    "id": "lean",
+    "label": "El torso se inclina sobre la pierna delantera",
+    "region": "torso"
+   },
+   {
+    "id": "half",
+    "label": "La rodilla de atrás queda demasiado alta",
+    "region": "knees"
+   }
+  ],
+  "frames": 168,
+  "fps": 30,
+  "set": "b_lunge",
+  "nameEn": "Forward Lunge"
+ },
+ {
+  "id": "bodyweight-reverse-lunge",
+  "name": "Zancada atrás con peso corporal",
+  "muscles": [
+   {
+    "name": "Cuádriceps",
+    "share": 1.0
+   },
+   {
+    "name": "Glúteos",
+    "share": 0.9
+   },
+   {
+    "name": "Isquiosurales",
+    "share": 0.45
+   },
+   {
+    "name": "Aductores",
+    "share": 0.4
+   },
+   {
+    "name": "Gemelos",
+    "share": 0.3
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "knees",
+    "label": "Las rodillas se meten hacia dentro",
+    "region": "knees"
+   },
+   {
+    "id": "lean",
+    "label": "El torso se inclina sobre la pierna delantera",
+    "region": "torso"
+   },
+   {
+    "id": "half",
+    "label": "La rodilla de atrás queda demasiado alta",
+    "region": "knees"
+   }
+  ],
+  "frames": 108,
+  "fps": 30,
+  "set": "b_lunge",
+  "nameEn": "Bodyweight Reverse Lunge"
+ },
+ {
+  "id": "bodyweight-alternating-lateral-lunge",
+  "name": "Zancada lateral alterna con peso corporal",
+  "muscles": [
+   {
+    "name": "Aductores",
+    "share": 1.0
+   },
+   {
+    "name": "Glúteos",
+    "share": 0.9
+   },
+   {
+    "name": "Cuádriceps",
+    "share": 0.9
+   },
+   {
+    "name": "Isquiosurales",
+    "share": 0.35
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "knees",
+    "label": "Las rodillas se meten hacia dentro",
+    "region": "knees"
+   },
+   {
+    "id": "back",
+    "label": "La espalda se redondea",
+    "region": "back"
+   },
+   {
+    "id": "half",
+    "label": "No se baja lo suficiente",
+    "region": "hips"
+   }
+  ],
+  "frames": 168,
+  "fps": 30,
+  "set": "b_lunge",
+  "nameEn": "Bodyweight Alternating Lateral Lunge"
+ }
+]

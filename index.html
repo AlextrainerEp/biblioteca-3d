@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Biblioteca de ejercicios 3D · Alex Training Lab</title>
+    <meta name="description" content="Ejercicios en 3D con sus errores más frecuentes, en español. Gira el cuerpo, ralentiza el movimiento y aprende la técnica correcta." />
+    <meta name="color-scheme" content="light" />
+    <link rel="icon" href="data:," />
+    <script type="module" crossorigin src="./assets/index-ChgtW6X4.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-Ceh6WGSZ.css">
+  </head>
+  <body>
+    <div id="brand-solo">
+      <img src="logo.png" alt="Alex Training Lab · Entrenamiento personal on-line" />
+      <p>Basado en <a href="https://github.com/cihataykas/talktofit-3d-exercises" target="_blank" rel="noopener">TalktoFit 3D Exercises</a> (Mustafa Cihat Aykaş, MIT) · <a href="CREDITOS_Y_LICENCIAS.txt" target="_blank">Créditos</a></p>
+    </div>
+    <aside id="library">
+      <header>
+        <a id="brand" href="./" aria-label="Alex Training Lab"><img src="logo.png" alt="Alex Training Lab · Entrenamiento personal on-line" /></a>
+        <h1 class="sr">Biblioteca de ejercicios 3D · Alex Training Lab</h1>
+        <input id="search" type="search" placeholder="Buscar ejercicio" aria-label="Buscar ejercicio" autocomplete="off" />
+        <select id="muscle" aria-label="Músculo"><option value="">Todos los músculos</option></select>
+        <p id="count" role="status"></p>
+      </header>
+      <ul id="list"></ul>
+      <p id="credits">Biblioteca 3D basada en <a href="https://github.com/cihataykas/talktofit-3d-exercises" target="_blank" rel="noopener">TalktoFit 3D Exercises</a> de Mustafa Cihat Aykaş (licencia MIT). Máquinas: <a href="https://github.com/devteamdrew/gym3d" target="_blank" rel="noopener">gym3d</a> de devteamdrew (MIT). Traducción al español: Alex Training Lab. <a href="CREDITOS_Y_LICENCIAS.txt" target="_blank">Licencias</a></p>
+    </aside>
+    <main>
+      <canvas id="stage" aria-label="Ejercicio en 3D. Arrastra para girar, usa la rueda para hacer zoom."></canvas>
+      <div id="top">
+        <div>
+          <h2 id="name"></h2>
+          <div id="muscles" class="chips" role="group" aria-label="Músculos que trabajan"></div>
+        </div>
+        <div id="sex" class="pair" role="group" aria-label="Cuerpo">
+          <button data-sex="male">Hombre</button><button data-sex="female">Mujer</button>
+        </div>
+      </div>
+      <p id="message" role="alert" hidden></p>
+      <div id="bottom">
+        <div id="forms">
+          <div id="form" class="pair" role="group" aria-label="Técnica">
+            <button data-form="good">Técnica correcta</button><button data-form="wrong">Técnica incorrecta</button>
+          </div>
+          <div id="mistakes" class="chips" role="group" aria-label="Errores frecuentes"></div>
+        </div>
+        <div id="transport">
+          <button id="previous" aria-label="Ejercicio anterior">‹</button>
+          <button id="play">Pausa</button>
+          <button id="next" aria-label="Ejercicio siguiente">›</button>
+          <input id="time" type="range" min="0" value="0" aria-label="Fotograma" />
+          <output id="frame"></output>
+          <select id="speed" aria-label="Velocidad">
+            <option value="0.25">0.25×</option>
+            <option value="0.5">0.5×</option>
+            <option value="1" selected>1×</option>
+            <option value="2">2×</option>
+          </select>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>
