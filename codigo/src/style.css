@@ -311,11 +311,21 @@ main {
   }
   #mistakes {
     max-width: 100%;
-    flex-wrap: nowrap;
-    overflow-x: auto;
-    scrollbar-width: none;
+    flex-wrap: wrap;
+    max-height: 20vh;
+    overflow-y: auto;
   }
-  .chips button {
+  #mistakes button {
+    flex: 0 1 auto;
+    max-width: 100%;
+    height: auto;
+    padding-top: 7px;
+    padding-bottom: 7px;
+    white-space: normal;
+    text-align: left;
+    line-height: 1.25;
+  }
+  #muscles button {
     flex: none;
   }
 }
