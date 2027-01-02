@@ -1,4 +1,6 @@
 import { ExercisePlayer, type Mistake, type Sex } from './player'
+const NOMBRE_PROPIO = (new URLSearchParams(location.search).get('n') ?? '').trim().slice(0, 120)
+let ID_INICIAL: string | null = null
 
 interface Exercise {
   id: string
@@ -78,6 +80,7 @@ function press() {
 
 async function open() {
   const [id, body] = location.hash.slice(1).split('/')
+  if (ID_INICIAL === null) ID_INICIAL = id ?? ''
   const next = exercises.find((e) => e.id === id) ?? exercises[0]
   sex = body === 'female' ? 'female' : 'male'
   current = next
@@ -85,8 +88,11 @@ async function open() {
   mistake = null
   wrong = false
   $('forms').hidden = !next.mistakes.length
-  document.title = `${next.name} · Alex Training Lab`
-  $('name').textContent = next.name
+  // Nombre propio del entrenador (?n=...) para el ejercicio con el que se abrió el enlace
+  const propio = NOMBRE_PROPIO && next.id === ID_INICIAL ? NOMBRE_PROPIO : ''
+  const nombre = propio || next.name
+  document.title = `${nombre} · Alex Training Lab`
+  $('name').textContent = nombre
   $('muscles').replaceChildren(...next.muscles.map((m, i) => chip(m.name, () => pickMuscle(muscle === i + 1 ? 0 : i + 1))))
   $('mistakes').replaceChildren(...next.mistakes.map((m) => chip(m.label, () => (mistake?.id === m.id && wrong ? show(null, false) : show(m, true)))))
   time.max = String(next.frames - 1)
